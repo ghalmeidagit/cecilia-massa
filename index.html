@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cecília Massa — Mezzo-Soprano | Ópera, Concerto &amp; Música de Câmara</title>
-  <meta name="description" content="Portfólio oficial da mezzo-soprano brasileira Cecília Massa. Ópera, repertório sinfônico e sacro, música de câmara, temporada 2026 e contato para contratações." />
+  <meta name="description" content="Portfólio oficial da mezzo-soprano brasileira Cecília Massa. Ópera, repertório sinfônico e sacro, música de câmara e contato para contratações." />
 
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website" />
@@ -23,14 +23,14 @@
   <!-- Fixed Architectural Header -->
   <header class="site-header" id="site-header">
     <div class="header-inner">
-      <a href="#hero" class="wordmark" aria-label="Cecília Massa — Início">
+      <a href="#hero" class="wordmark" aria-label="Cecília Massa">
         <span class="wordmark-name">CECÍLIA MASSA</span>
         <span class="wordmark-voice">MEZZO-SOPRANO</span>
       </a>
 
       <nav class="main-nav" aria-label="Navegação principal">
         <a href="#biografia" data-i18n="nav.bio">Biografia</a>
-        <a href="#temporada" data-i18n="nav.season">Temporada</a>
+        <a href="#temporadas" data-i18n="nav.seasons">Temporadas</a>
         <a href="#repertorio" data-i18n="nav.repertoire">Repertório</a>
         <a href="#midia" data-i18n="nav.media">Mídia</a>
         <a href="#galeria" data-i18n="nav.gallery">Galeria</a>
@@ -38,7 +38,7 @@
       </nav>
 
       <div class="header-controls">
-        <div class="lang-switch" role="group" aria-label="Selecionar idioma">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
           <button type="button" class="lang-btn active" data-lang="pt" aria-pressed="true">PT</button>
           <span class="lang-sep" aria-hidden="true">/</span>
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
@@ -57,7 +57,7 @@
     <div class="mobile-drawer-inner">
       <nav class="mobile-nav" aria-label="Menu mobile">
         <a href="#biografia" data-i18n="nav.bio">Biografia</a>
-        <a href="#temporada" data-i18n="nav.season">Temporada</a>
+        <a href="#temporadas" data-i18n="nav.seasons">Temporadas</a>
         <a href="#repertorio" data-i18n="nav.repertoire">Repertório</a>
         <a href="#midia" data-i18n="nav.media">Mídia</a>
         <a href="#galeria" data-i18n="nav.gallery">Galeria</a>
@@ -88,33 +88,17 @@
           </h1>
 
           <p class="hero-subtitle" data-i18n="hero.subtitle">Ópera · Concerto Sinfônico · Música de Câmara</p>
-          <p class="hero-quote" data-i18n="hero.quote">Presença cênica de recorte editorial, do rigor sacro de Bach e Mozart à dramaticidade da ópera romântica e do repertório de câmara.</p>
 
           <div class="hero-actions">
-            <a href="#repertorio" class="btn btn-primary" data-i18n="hero.ctaPrimary">Explorar Repertório</a>
-            <a href="#contato" class="btn btn-outline" data-i18n="hero.ctaSecondary">Contato &amp; Contratação</a>
+            <a href="#contato" class="btn btn-outline" data-i18n="hero.ctaContact">Contato</a>
           </div>
         </div>
 
         <div class="hero-visual">
           <div class="hero-frame-primary">
-            <img src="assets/images/hero-perfil.jpg" alt="Cecília Massa — Mezzo-Soprano" loading="eager" />
+            <img src="assets/images/hero-perfil.jpg" id="hero-photo" alt="Cecília Massa — Mezzo-Soprano, retrato editorial de perfil" loading="eager" decoding="async" />
           </div>
-          <span class="vertical-margin-note hero-margin-note" data-i18n="hero.marginNote">ANDANTE ESPRESSIVO — SÃO PAULO</span>
         </div>
-      </div>
-
-      <a href="#palcos" class="scroll-cue" aria-label="Rolar para baixo">
-        <span data-i18n="hero.scrollHint">Rolar</span>
-        <span class="scroll-line" aria-hidden="true"></span>
-      </a>
-    </section>
-
-    <!-- VENUES & HOUSES LEDGER STRIP (DARK SUBTLE) -->
-    <section class="venues-strip theme-dark-subtle" id="palcos" aria-label="Palcos e Conjuntos">
-      <div class="container venues-inner">
-        <span class="venues-label" data-i18n="venuesStrip.label">Palcos &amp; Conjuntos</span>
-        <ul class="venues-list" id="venues-list"></ul>
       </div>
     </section>
 
@@ -129,11 +113,10 @@
           <div class="bio-media">
             <figure class="editorial-figure sticky-figure">
               <div class="figure-frame">
-                <img src="assets/images/bio-rafael-monteiro.jpg" alt="Cecília Massa em vestido preto plissado — Foto por Rafael Monteiro" loading="lazy" />
+                <img src="assets/images/bio-rafael-monteiro.jpg" id="bio-photo" alt="Cecília Massa em vestido preto plissado" loading="lazy" decoding="async" />
               </div>
               <figcaption class="figure-caption">
-                <span data-i18n="bio.photoCaption">Cecília Massa · Retrato Editorial</span>
-                <span class="caption-credit" data-i18n="bio.photoCredit">Foto: Rafael Monteiro</span>
+                <span data-i18n="bio.photoCaption">Cecília Massa</span>
               </figcaption>
             </figure>
           </div>
@@ -142,13 +125,7 @@
             <span class="section-index" data-i18n="bio.sectionLabel">01 — Biografia</span>
             <h2 class="section-heading" data-i18n="bio.heading">Voz, cena e precisão estilística.</h2>
 
-            <div class="tabs-bar" role="tablist" aria-label="Versões da biografia">
-              <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-bio-tab="short" data-i18n="bio.tabs.short">Resumo</button>
-              <button type="button" class="tab-btn" role="tab" aria-selected="false" data-bio-tab="full" data-i18n="bio.tabs.full">Trajetória Completa</button>
-              <button type="button" class="tab-btn" role="tab" aria-selected="false" data-bio-tab="education" data-i18n="bio.tabs.education">Formação &amp; Prêmios</button>
-            </div>
-
-            <div class="bio-panel" id="bio-panel" aria-live="polite"></div>
+            <div class="bio-panel" id="bio-panel"></div>
 
             <div class="bio-actions">
               <button type="button" class="btn btn-dark-outline" id="copy-bio-btn" data-i18n="bio.copyBtn">Copiar Biografia</button>
@@ -159,44 +136,18 @@
       </div>
     </section>
 
-    <!-- 02 · TEMPORADA & AGENDA (DARK CHIAROSCURO) -->
-    <section class="section-season theme-dark" id="temporada">
-      <div class="section-watermark" aria-hidden="true" data-i18n="season.watermark">TEMPORADA</div>
+    <!-- 02 · TEMPORADAS (DARK CHIAROSCURO) -->
+    <section class="section-season theme-dark" id="temporadas">
+      <div class="section-watermark" aria-hidden="true" data-i18n="seasons.watermark">TEMPORADAS</div>
       <div class="container">
         <div class="section-header-split">
           <div>
-            <span class="section-index" data-i18n="season.sectionLabel">02 — Temporada &amp; Agenda</span>
-            <h2 class="section-heading" data-i18n="season.heading">Palcos recentes &amp; marcos de concerto.</h2>
-          </div>
-
-          <div class="pill-switch" role="group" aria-label="Filtrar temporada">
-            <button type="button" class="pill-btn active" data-season-filter="2026" data-i18n="season.filter2026">Temporada 2026</button>
-            <button type="button" class="pill-btn" data-season-filter="history" data-i18n="season.filterHistory">Marcos Selecionados</button>
+            <span class="section-index" data-i18n="seasons.sectionLabel">02 — Temporadas</span>
+            <h2 class="section-heading" data-i18n="seasons.heading">Palcos, orquestras e produções.</h2>
           </div>
         </div>
 
-        <div class="season-grid">
-          <!-- Featured 2026 Poster Card -->
-          <article class="season-featured">
-            <div class="season-poster-wrap">
-              <img src="assets/images/cartaz-cantos-ancestrais.jpg" alt="Cartaz do concerto Cantos Ancestrais — OSUSP 2026" loading="lazy" />
-            </div>
-            <div class="season-featured-body">
-              <span class="crimson-tag" data-i18n="season.featuredTag">Destaque · Temporada 2026</span>
-              <p class="featured-series" data-i18n="season.featuredSeries">OSUSP · Caleidoscópio Sonoro</p>
-              <h3 class="featured-title" data-i18n="season.featuredTitle">Cantos Ancestrais</h3>
-              <p class="featured-meta" data-i18n="season.featuredMeta">28 NOV 2026 · SÁB · 16H00 · Centro Cultural Camargo Guarnieri</p>
-
-              <div class="featured-program">
-                <span class="program-label" data-i18n="season.featuredProgramLabel">Programa da Noite</span>
-                <ul class="program-list" id="featured-program-list"></ul>
-              </div>
-            </div>
-          </article>
-
-          <!-- Typographic Metropolitan-style Ledger -->
-          <div class="season-ledger" id="season-ledger" aria-live="polite"></div>
-        </div>
+        <div class="season-ledger" id="season-ledger"></div>
       </div>
     </section>
 
@@ -211,7 +162,7 @@
           <div class="section-header-split">
             <div>
               <span class="section-index" data-i18n="repertoire.sectionLabel">03 — Repertório</span>
-              <h2 class="section-heading" data-i18n="repertoire.heading">Arquitetura vocal entre a ópera, o sacro e a câmara.</h2>
+              <h2 class="section-heading" data-i18n="repertoire.heading">Da ópera ao repertório sacro e de câmara.</h2>
             </div>
           </div>
 
@@ -234,128 +185,88 @@
 
     <!-- 04 · PALCO & MÍDIA (DARK CHIAROSCURO) -->
     <section class="section-media theme-dark" id="midia">
-      <!-- Symphonic Full-Bleed Architectural Interlude -->
       <div class="stage-interlude">
-        <img src="assets/images/palco-ufrj.jpg" alt="Cecília Massa cantando com a Orquestra Sinfônica da UFRJ e Coral Brasil Ensemble" loading="lazy" />
+        <img src="assets/images/palco-ufrj.jpg" id="stage-interlude-photo" alt="Cecília Massa cantando como solista diante da Orquestra Sinfônica da UFRJ e do Coral Brasil Ensemble" loading="lazy" decoding="async" />
         <div class="stage-interlude-overlay"></div>
         <div class="container stage-interlude-caption">
           <span class="hairline-accent" aria-hidden="true"></span>
-          <p data-i18n="media.interludeCaption">Rapsódia para Contralto, Op. 53 (J. Brahms) · Orquestra Sinfônica da UFRJ e Coral Brasil Ensemble · Regência: Fernando Malheiro · Foto: Vitor Jorge</p>
+          <p data-i18n="media.interludeCaption">Rapsódia para Contralto, Op. 53 (J. Brahms) · Orquestra Sinfônica da UFRJ e Coral Brasil Ensemble · Regência: Fernando Malheiro</p>
         </div>
       </div>
 
       <div class="container media-content">
         <div class="section-header-split">
           <div>
-            <span class="section-index" data-i18n="media.sectionLabel">04 — Mídia &amp; Registros</span>
-            <h2 class="section-heading" data-i18n="media.heading">Arquitetura para escuta e cena.</h2>
-            <p class="section-intro" data-i18n="media.intro">Seleção curada de registros de estúdio, concertos gravados e recitais de câmara. Os espaços abaixo já estão estruturados para incorporar os links oficiais do YouTube e faixas de áudio.</p>
+            <span class="section-index" data-i18n="media.sectionLabel">04 — Mídia</span>
+            <h2 class="section-heading" data-i18n="media.heading">Escuta e presença em cena.</h2>
           </div>
         </div>
 
-        <h3 class="subsection-title" data-i18n="media.videosHeading">Registros em Vídeo</h3>
+        <h3 class="subsection-title" data-i18n="media.videosHeading">Vídeos</h3>
         <div class="video-grid" id="video-grid"></div>
 
-        <h3 class="subsection-title audio-subsection-title" data-i18n="media.audiosHeading">Recital em Áudio</h3>
+        <h3 class="subsection-title audio-subsection-title" data-i18n="media.audiosHeading">Áudio</h3>
         <div class="audio-ledger" id="audio-ledger"></div>
       </div>
     </section>
 
-    <!-- 05 · GALERIA EDITORIAL & IMPRENSA (LIGHT) -->
+    <!-- 05 · GALERIA & IMPRENSA (LIGHT) -->
     <section class="section-gallery theme-light" id="galeria">
       <div class="container">
         <div class="section-header-split">
           <div>
             <span class="section-index" data-i18n="gallery.sectionLabel">05 — Galeria &amp; Imprensa</span>
-            <h2 class="section-heading" data-i18n="gallery.heading">Retratos editoriais, cena &amp; reconhecimento.</h2>
-          </div>
-
-          <div class="pill-switch pill-switch-light" role="group" aria-label="Filtrar galeria">
-            <button type="button" class="pill-btn active" data-gallery-filter="all" data-i18n="gallery.filters.all">Todos</button>
-            <button type="button" class="pill-btn" data-gallery-filter="portraits" data-i18n="gallery.filters.portraits">Retratos</button>
-            <button type="button" class="pill-btn" data-gallery-filter="stage" data-i18n="gallery.filters.stage">Palco &amp; Bastidores</button>
-            <button type="button" class="pill-btn" data-gallery-filter="press" data-i18n="gallery.filters.press">Cartazes &amp; Imprensa</button>
+            <h2 class="section-heading" data-i18n="gallery.heading">Retrato editorial &amp; reconhecimento.</h2>
           </div>
         </div>
 
-        <div class="gallery-grid" id="gallery-grid"></div>
+        <div class="gallery-showcase" id="gallery-showcase"></div>
 
         <div class="press-block">
           <h3 class="subsection-title subsection-title-light" data-i18n="gallery.pressHeading">Imprensa &amp; Reconhecimentos</h3>
-          <div class="press-grid" id="press-grid"></div>
+          <div class="press-layout">
+            <div class="press-featured" id="press-featured"></div>
+            <div class="press-grid" id="press-grid"></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 06 · CONTATO & BOOKING (DARK) -->
+    <!-- 06 · CONTATO (DARK) -->
     <section class="section-contact theme-dark" id="contato">
       <div class="container contact-grid">
-        <div class="contact-aside">
-          <div class="contact-portrait">
-            <img src="assets/images/editorial-olhar.jpg" alt="Cecília Massa — Retrato em chiaroscuro" loading="lazy" />
-          </div>
+        <div class="contact-portrait">
+          <img src="assets/images/editorial-olhar.jpg" id="contact-photo" alt="Retrato em chiaroscuro de Cecília Massa" loading="lazy" decoding="async" />
+        </div>
 
-          <div class="contact-direct">
-            <span class="section-index" data-i18n="contact.sectionLabel">06 — Contato &amp; Contratação</span>
-            <h2 class="section-heading" data-i18n="contact.heading">Convites artísticos, concertos e imprensa.</h2>
-            <p class="contact-intro" data-i18n="contact.intro">Para solicitações de temporadas de ópera, concertos sinfônicos, recitais de câmara ou entrevistas, utilize o contato direto ou envie sua mensagem.</p>
+        <div class="contact-direct">
+          <span class="section-index" data-i18n="contact.sectionLabel">06 — Contato</span>
+          <h2 class="section-heading" data-i18n="contact.heading">Convites artísticos, concertos e imprensa.</h2>
+          <p class="contact-intro" data-i18n="contact.intro">Para convites de temporadas de ópera, concertos sinfônicos, recitais de câmara ou solicitações de imprensa, entre em contato diretamente pelos canais abaixo.</p>
 
-            <div class="direct-cards">
-              <div class="direct-item">
-                <span class="mono-label" data-i18n="contact.emailLabel">E-mail Profissional</span>
-                <div class="direct-value-row">
-                  <a href="mailto:contato@ceciliamassa.com" id="contact-email-link" class="direct-link">contato@ceciliamassa.com</a>
-                  <button type="button" class="mini-copy-btn" id="copy-email-btn" data-i18n="contact.copyEmail">Copiar e-mail</button>
-                </div>
+          <div class="direct-cards">
+            <div class="direct-item">
+              <span class="mono-label" data-i18n="contact.emailLabel">E-mail Profissional</span>
+              <div class="direct-value-row">
+                <a href="mailto:contato@ceciliamassa.com" id="contact-email-link" class="direct-link">contato@ceciliamassa.com</a>
+                <button type="button" class="mini-copy-btn" id="copy-email-btn" data-i18n="contact.copyEmail">Copiar e-mail</button>
               </div>
+            </div>
 
-              <div class="direct-item">
-                <span class="mono-label" data-i18n="contact.socialLabel">Canais Oficiais</span>
-                <div class="social-links">
-                  <a href="https://instagram.com/ceciliamassamezzo" target="_blank" rel="noopener noreferrer" id="contact-instagram-link" class="direct-link">@ceciliamassamezzo</a>
-                  <span class="dot-sep" aria-hidden="true">·</span>
-                  <span class="direct-location" id="contact-location">São Paulo, Brasil</span>
-                </div>
+            <div class="direct-item">
+              <span class="mono-label" data-i18n="contact.socialLabel">Canais Oficiais</span>
+              <div class="social-links">
+                <a href="https://instagram.com/ceciliamassamezzo" target="_blank" rel="noopener noreferrer" id="contact-instagram-link" class="direct-link">@ceciliamassamezzo</a>
+                <span class="dot-sep" aria-hidden="true">·</span>
+                <span class="direct-location" id="contact-location">São Paulo, Brasil</span>
               </div>
+            </div>
 
-              <div class="direct-item">
-                <button type="button" class="btn btn-outline btn-sm" id="contact-presskit-btn" data-i18n="contact.pressKitLink">Baixar Press Kit &amp; Fotos</button>
-              </div>
+            <div class="direct-item direct-item-actions">
+              <button type="button" class="btn btn-outline btn-sm" id="contact-presskit-btn" data-i18n="contact.pressKitLink">Press Kit &amp; Fotos em Alta</button>
             </div>
           </div>
         </div>
-
-        <form class="contact-form" id="contact-form" novalidate>
-          <div class="form-field">
-            <label for="f-name" data-i18n="contact.form.name">Nome completo</label>
-            <input type="text" id="f-name" name="name" required autocomplete="name" placeholder="Seu nome" />
-          </div>
-
-          <div class="form-field">
-            <label for="f-org" data-i18n="contact.form.org">Teatro, Orquestra ou Instituição</label>
-            <input type="text" id="f-org" name="org" autocomplete="organization" placeholder="Opcional" />
-          </div>
-
-          <div class="form-field">
-            <label for="f-email" data-i18n="contact.form.email">E-mail</label>
-            <input type="email" id="f-email" name="email" required autocomplete="email" placeholder="nome@instituicao.com" />
-          </div>
-
-          <div class="form-field">
-            <label for="f-subject" data-i18n="contact.form.subject">Natureza do contato</label>
-            <select id="f-subject" name="subject"></select>
-          </div>
-
-          <div class="form-field">
-            <label for="f-message" data-i18n="contact.form.message">Mensagem</label>
-            <textarea id="f-message" name="message" rows="5" required placeholder="Datas previstas, repertório ou informações do projeto..."></textarea>
-          </div>
-
-          <div class="form-actions">
-            <button type="submit" class="btn btn-primary" data-i18n="contact.form.submit">Enviar Mensagem</button>
-            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
-          </div>
-        </form>
       </div>
     </section>
   </main>
@@ -368,30 +279,26 @@
         <span class="wordmark-voice">MEZZO-SOPRANO</span>
       </div>
       <div class="footer-meta">
-        <p data-i18n="footer.rights">© 2026 Cecília Massa · Mezzo-Soprano. Todos os direitos reservados.</p>
-        <p class="footer-credits" data-i18n="footer.credits">Direção Editorial · Créditos fotográficos: Rafael Monteiro, Vitor Jorge, Rafael Nikko, Gustavo Almeida e Heloisa Bortz.</p>
+        <p data-i18n="footer.rights">© 2026 Cecília Massa · Mezzo-Soprano.</p>
       </div>
-      <div class="footer-lang">
-        <button type="button" class="lang-btn-footer" data-lang="pt">PT</button>
+      <div class="footer-lang" role="group" aria-label="Idioma / Language">
+        <button type="button" class="lang-btn-footer" data-lang="pt" aria-pressed="true">PT</button>
         <span aria-hidden="true">/</span>
-        <button type="button" class="lang-btn-footer" data-lang="en">EN</button>
+        <button type="button" class="lang-btn-footer" data-lang="en" aria-pressed="false">EN</button>
       </div>
     </div>
   </footer>
 
-  <!-- Lightbox Modal (Gallery) -->
+  <!-- Lightbox Modal (Single Photo Viewer) -->
   <div class="modal-backdrop" id="lightbox-modal" hidden role="dialog" aria-modal="true" aria-label="Visualizador de fotografia">
     <div class="modal-shell lightbox-shell">
       <button type="button" class="modal-close" id="lightbox-close" aria-label="Fechar">×</button>
-      <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Anterior">‹</button>
       <figure class="lightbox-figure">
         <img src="" alt="" id="lightbox-img" />
         <figcaption class="lightbox-caption">
           <strong id="lightbox-title"></strong>
-          <span id="lightbox-credit"></span>
         </figcaption>
       </figure>
-      <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Próxima">›</button>
     </div>
   </div>
 
@@ -414,7 +321,7 @@
       <button type="button" class="modal-close" id="presskit-close" aria-label="Fechar">×</button>
       <div class="presskit-header">
         <h3 id="presskit-modal-title" data-i18n="pressModal.title">Press Kit &amp; Fotografias em Alta</h3>
-        <p data-i18n="pressModal.subtitle">Material curado para programas de concerto, divulgação institucional e imprensa. Ao utilizar as imagens, mantenha os créditos fotográficos.</p>
+        <p data-i18n="pressModal.subtitle">Material curado para programas de concerto, divulgação institucional e imprensa.</p>
       </div>
       <div class="presskit-grid" id="presskit-grid"></div>
     </div>
