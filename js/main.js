@@ -6,12 +6,7 @@
 
   const state = {
     lang: "pt",
-    bioTab: "short",
-    seasonFilter: "2026",
-    repTab: "opera",
-    galleryFilter: "all",
-    lightboxIndex: 0,
-    filteredGallery: []
+    repTab: "opera"
   };
 
   try {
@@ -49,25 +44,24 @@
       if (typeof val === "string") el.textContent = val;
     });
 
-    // Placeholders and labels
-    $("#f-name").placeholder = dict.contact.form.namePlaceholder;
-    $("#f-org").placeholder = dict.contact.form.orgPlaceholder;
-    $("#f-email").placeholder = dict.contact.form.emailPlaceholder;
-    $("#f-message").placeholder = dict.contact.form.messagePlaceholder;
+    // Accessible image alt & aria-label updates
+    $("#hero-photo").alt = dict.hero.photoAlt;
+    $("#bio-photo").alt = dict.bio.photoAlt;
+    $("#stage-interlude-photo").alt = dict.media.interludeAlt;
+    $("#contact-photo").alt = dict.contact.photoAlt;
 
-    // Subject options
-    const subjectSelect = $("#f-subject");
-    const prevIdx = subjectSelect.selectedIndex >= 0 ? subjectSelect.selectedIndex : 0;
-    subjectSelect.innerHTML = dict.contact.form.subjects
-      .map((label) => `<option value="${escapeHtml(label)}">${escapeHtml(label)}</option>`)
-      .join("");
-    if (prevIdx < subjectSelect.options.length) subjectSelect.selectedIndex = prevIdx;
+    const drawerOpen = !$("#mobile-drawer").hidden;
+    $("#menu-toggle").setAttribute("aria-label", drawerOpen ? dict.nav.menuClose : dict.nav.menuOpen);
+    $("#lightbox-modal").setAttribute("aria-label", dict.nav.lightboxLabel);
+    $$("#lightbox-close, #media-modal-close, #presskit-close").forEach((btn) => {
+      btn.setAttribute("aria-label", dict.nav.closeModal);
+    });
 
     // Language toggle buttons
     $$(".lang-btn, .lang-btn-footer").forEach((btn) => {
       const active = btn.getAttribute("data-lang") === state.lang;
       btn.classList.toggle("active", active);
-      if (btn.hasAttribute("aria-pressed")) btn.setAttribute("aria-pressed", String(active));
+      btn.setAttribute("aria-pressed", String(active));
     });
 
     // Contact config bindings
@@ -85,64 +79,18 @@
     $("#contact-location").textContent = cfg.location[state.lang];
   }
 
-  function renderVenues() {
-    const items = window.I18N_DATA[state.lang].venuesStrip.items;
-    $("#venues-list").innerHTML = items
-      .map((item) => `<li>${escapeHtml(item)}</li>`)
-      .join("");
-  }
-
   function renderBio() {
     const bio = window.I18N_DATA[state.lang].bio;
-    const panel = $("#bio-panel");
-
-    $$("[data-bio-tab]").forEach((btn) => {
-      const active = btn.getAttribute("data-bio-tab") === state.bioTab;
-      btn.classList.toggle("active", active);
-      btn.setAttribute("aria-selected", String(active));
-    });
-
-    if (state.bioTab === "education") {
-      panel.innerHTML = `<ul class="edu-list">${bio.educationItems
-        .map(
-          (item) => `
-          <li class="edu-item">
-            <span class="edu-year">${escapeHtml(item.year)}</span>
-            <div>
-              <h3 class="edu-title">${escapeHtml(item.title)}</h3>
-              <p class="edu-detail">${escapeHtml(item.detail)}</p>
-            </div>
-          </li>`
-        )
-        .join("")}</ul>`;
-    } else {
-      const paragraphs = state.bioTab === "full" ? bio.fullParagraphs : bio.shortParagraphs;
-      panel.innerHTML = paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("");
-    }
+    $("#bio-panel").innerHTML = bio.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("");
   }
 
-  function renderSeason() {
-    const season = window.I18N_DATA[state.lang].season;
-    $("#featured-program-list").innerHTML = season.featuredProgram
-      .map(
-        (entry) => `
-        <li>
-          <strong>${escapeHtml(entry.composer)}</strong>
-          <span>${escapeHtml(entry.work)}</span>
-        </li>`
-      )
-      .join("");
-
-    $$("[data-season-filter]").forEach((btn) => {
-      btn.classList.toggle("active", btn.getAttribute("data-season-filter") === state.seasonFilter);
-    });
-
-    const items = state.seasonFilter === "2026" ? season.items2026 : season.itemsHistory;
-    $("#season-ledger").innerHTML = items
+  function renderSeasons() {
+    const seasons = window.I18N_DATA[state.lang].seasons;
+    $("#season-ledger").innerHTML = seasons.items
       .map(
         (item) => `
         <article class="ledger-row">
-          <span class="ledger-date">${escapeHtml(item.date)}</span>
+          <span class="ledger-date">${escapeHtml(item.category)}</span>
           <div>
             <h3 class="ledger-title">${escapeHtml(item.title)}</h3>
             <p class="ledger-role">${escapeHtml(item.role)}</p>
@@ -162,13 +110,14 @@
     });
 
     const rows = rep[state.repTab] || [];
+    const cols = rep.columns;
     $("#repertoire-list").innerHTML = rows
       .map(
         (row) => `
         <div class="repertoire-row">
-          <span class="rep-composer">${escapeHtml(row.composer)}</span>
-          <span class="rep-work">${escapeHtml(row.work)}</span>
-          <span class="rep-context">${escapeHtml(row.context)}</span>
+          <span class="rep-composer" data-label="${escapeHtml(cols.composer)}">${escapeHtml(row.composer)}</span>
+          <span class="rep-work" data-label="${escapeHtml(cols.work)}">${escapeHtml(row.work)}</span>
+          <span class="rep-context" data-label="${escapeHtml(cols.context)}">${escapeHtml(row.context)}</span>
         </div>`
       )
       .join("");
@@ -185,14 +134,14 @@
         return `
           <button type="button" class="video-card" data-video-id="${escapeHtml(v.id)}">
             <div class="video-thumb">
-              <img src="${escapeHtml(v.posterImage)}" alt="${escapeHtml(v.work)} — ${escapeHtml(v.composer)}" decoding="async" />
+              <img src="${escapeHtml(v.posterImage)}" alt="${escapeHtml(v.work)} — ${escapeHtml(v.composer)}" loading="lazy" decoding="async" />
               <div class="video-thumb-scrim">
                 <span class="play-circle" aria-hidden="true"><span class="play-triangle"></span></span>
               </div>
               <span class="video-badge ${hasVideo ? "ready" : ""}">${escapeHtml(badgeLabel)}</span>
             </div>
             <div class="video-meta">
-              <span class="video-composer">${escapeHtml(v.composer)} · ${escapeHtml(v.year)}</span>
+              <span class="video-composer">${escapeHtml(v.composer)}</span>
               <h4 class="video-work">${escapeHtml(v.work)}</h4>
               <p class="video-context">${escapeHtml(v.operaOrContext[state.lang])} · ${escapeHtml(v.venueOrStudio[state.lang])}</p>
             </div>
@@ -220,37 +169,32 @@
       .join("");
   }
 
-  function renderGallery() {
-    const items = window.I18N_DATA[state.lang].gallery.items;
-    $$("[data-gallery-filter]").forEach((btn) => {
-      btn.classList.toggle("active", btn.getAttribute("data-gallery-filter") === state.galleryFilter);
-    });
+  function renderGalleryAndPress() {
+    const gallery = window.I18N_DATA[state.lang].gallery;
+    const featured = gallery.featuredPhoto;
+    const pressPhoto = gallery.pressPhoto;
 
-    state.filteredGallery =
-      state.galleryFilter === "all" ? items : items.filter((item) => item.category === state.galleryFilter);
+    $("#gallery-showcase").innerHTML = `
+      <div class="showcase-split">
+        <div class="showcase-copy">
+          <h3 class="subsection-title subsection-title-light">${escapeHtml(gallery.gallerySubheading)}</h3>
+          <p class="showcase-title">${escapeHtml(featured.title)}</p>
+          <button type="button" class="btn btn-dark-outline" data-lightbox-target="gallery">${escapeHtml(featured.zoomHint)}</button>
+        </div>
+        <button type="button" class="showcase-photo-btn" data-lightbox-target="gallery" aria-label="${escapeHtml(featured.zoomHint)}">
+          <img src="${escapeHtml(featured.src)}" alt="${escapeHtml(featured.alt)}" loading="lazy" decoding="async" />
+        </button>
+      </div>`;
 
-    $("#gallery-grid").innerHTML = state.filteredGallery
-      .map((item, idx) => {
-        const isWide = item.src.includes("palco-ufrj");
-        const isPoster = item.src.includes("cartaz-") || item.src.includes("lopera");
-        const classes = ["gallery-card", isWide ? "is-wide" : "", isPoster ? "is-poster" : ""]
-          .filter(Boolean)
-          .join(" ");
-        return `
-          <button type="button" class="${classes}" data-gallery-idx="${idx}">
-            <div class="gallery-card-media">
-              <img src="${escapeHtml(item.src)}" alt="${escapeHtml(item.title)}" decoding="async" />
-            </div>
-            <div class="gallery-card-info">
-              <span class="gallery-card-title">${escapeHtml(item.title)}</span>
-              <span class="gallery-card-credit">${escapeHtml(item.credit)}</span>
-            </div>
-          </button>`;
-      })
-      .join("");
+    $("#press-featured").innerHTML = `
+      <button type="button" class="press-cover-btn" data-lightbox-target="press" aria-label="${escapeHtml(pressPhoto.zoomHint)}">
+        <div class="press-cover-frame">
+          <img src="${escapeHtml(pressPhoto.src)}" alt="${escapeHtml(pressPhoto.alt)}" loading="lazy" decoding="async" />
+        </div>
+        <span class="press-cover-caption">${escapeHtml(pressPhoto.title)}</span>
+      </button>`;
 
-    const pressItems = window.I18N_DATA[state.lang].gallery.pressItems;
-    $("#press-grid").innerHTML = pressItems
+    $("#press-grid").innerHTML = gallery.pressItems
       .map(
         (p) => `
         <article class="press-card">
@@ -267,12 +211,9 @@
       .map(
         (photo) => `
         <div class="presskit-item">
-          <img src="${escapeHtml(photo.file)}" alt="${escapeHtml(photo.label[state.lang])}" decoding="async" />
+          <img src="${escapeHtml(photo.file)}" alt="${escapeHtml(photo.label[state.lang])}" loading="lazy" decoding="async" />
           <div class="presskit-item-body">
-            <div>
-              <strong>${escapeHtml(photo.label[state.lang])}</strong><br />
-              <span>${escapeHtml(photo.credit)}</span>
-            </div>
+            <strong>${escapeHtml(photo.label[state.lang])}</strong>
             <a class="btn btn-outline btn-sm" href="${escapeHtml(photo.file)}" download>${escapeHtml(pressText.download)}</a>
           </div>
         </div>`
@@ -282,25 +223,23 @@
 
   function renderAll() {
     applyStaticTranslations();
-    renderVenues();
     renderBio();
-    renderSeason();
+    renderSeasons();
     renderRepertoire();
     renderMedia();
-    renderGallery();
+    renderGalleryAndPress();
     renderPressKitModal();
   }
 
-  function openLightbox(index) {
-    if (!state.filteredGallery.length) return;
-    state.lightboxIndex = (index + state.filteredGallery.length) % state.filteredGallery.length;
-    const item = state.filteredGallery[state.lightboxIndex];
+  function openLightbox(target) {
+    const gallery = window.I18N_DATA[state.lang].gallery;
+    const item = target === "press" ? gallery.pressPhoto : gallery.featuredPhoto;
     $("#lightbox-img").src = item.src;
-    $("#lightbox-img").alt = item.title;
+    $("#lightbox-img").alt = item.alt;
     $("#lightbox-title").textContent = item.title;
-    $("#lightbox-credit").textContent = item.credit;
     $("#lightbox-modal").hidden = false;
     document.body.style.overflow = "hidden";
+    $("#lightbox-close").focus();
   }
 
   function openVideoModal(videoId) {
@@ -308,7 +247,7 @@
     if (!video) return;
     const mediaText = window.I18N_DATA[state.lang].media;
 
-    $("#media-modal-composer").textContent = `${video.composer} · ${video.year}`;
+    $("#media-modal-composer").textContent = video.composer;
     $("#media-modal-title").textContent = video.work;
     $("#media-modal-context").textContent = `${video.operaOrContext[state.lang]} — ${video.venueOrStudio[state.lang]}`;
 
@@ -325,6 +264,7 @@
     }
     $("#media-modal").hidden = false;
     document.body.style.overflow = "hidden";
+    $("#media-modal-close").focus();
   }
 
   function closeAllModals() {
@@ -338,9 +278,11 @@
   function toggleMobileDrawer(forceState) {
     const drawer = $("#mobile-drawer");
     const toggle = $("#menu-toggle");
+    const navText = window.I18N_DATA[state.lang].nav;
     const isOpen = forceState !== undefined ? forceState : drawer.hidden;
     drawer.hidden = !isOpen;
     toggle.setAttribute("aria-expanded", String(isOpen));
+    toggle.setAttribute("aria-label", isOpen ? navText.menuClose : navText.menuOpen);
     document.body.style.overflow = isOpen ? "hidden" : "";
   }
 
@@ -354,7 +296,6 @@
   }
 
   function bindEvents() {
-    // Language switcher
     document.addEventListener("click", (e) => {
       const langBtn = e.target.closest("[data-lang]");
       if (langBtn) {
@@ -369,31 +310,10 @@
         return;
       }
 
-      const bioTab = e.target.closest("[data-bio-tab]");
-      if (bioTab) {
-        state.bioTab = bioTab.getAttribute("data-bio-tab");
-        renderBio();
-        return;
-      }
-
-      const seasonBtn = e.target.closest("[data-season-filter]");
-      if (seasonBtn) {
-        state.seasonFilter = seasonBtn.getAttribute("data-season-filter");
-        renderSeason();
-        return;
-      }
-
       const repBtn = e.target.closest("[data-rep-tab]");
       if (repBtn) {
         state.repTab = repBtn.getAttribute("data-rep-tab");
         renderRepertoire();
-        return;
-      }
-
-      const galleryFilterBtn = e.target.closest("[data-gallery-filter]");
-      if (galleryFilterBtn) {
-        state.galleryFilter = galleryFilterBtn.getAttribute("data-gallery-filter");
-        renderGallery();
         return;
       }
 
@@ -403,26 +323,20 @@
         return;
       }
 
-      const galleryCard = e.target.closest("[data-gallery-idx]");
-      if (galleryCard) {
-        openLightbox(Number(galleryCard.getAttribute("data-gallery-idx")));
-        return;
+      const lightboxBtn = e.target.closest("[data-lightbox-target]");
+      if (lightboxBtn) {
+        openLightbox(lightboxBtn.getAttribute("data-lightbox-target"));
       }
     });
 
-    // Copy bio
     $("#copy-bio-btn").addEventListener("click", () => {
       const bio = window.I18N_DATA[state.lang].bio;
-      const text =
-        state.bioTab === "education"
-          ? bio.educationItems.map((i) => `${i.year} — ${i.title}: ${i.detail}`).join("\n")
-          : (state.bioTab === "full" ? bio.fullParagraphs : bio.shortParagraphs).join("\n\n");
+      const text = bio.paragraphs.join("\n\n");
       if (navigator.clipboard) {
         navigator.clipboard.writeText(text).then(() => showToast(bio.copiedToast));
       }
     });
 
-    // Copy email
     $("#copy-email-btn").addEventListener("click", () => {
       const email = window.SITE_CONFIG.contact.email;
       const msg = window.I18N_DATA[state.lang].contact.emailCopied;
@@ -431,15 +345,14 @@
       }
     });
 
-    // Press kit modal triggers
     const openPressKit = () => {
       $("#presskit-modal").hidden = false;
       document.body.style.overflow = "hidden";
+      $("#presskit-close").focus();
     };
     $("#open-presskit-btn").addEventListener("click", openPressKit);
     $("#contact-presskit-btn").addEventListener("click", openPressKit);
 
-    // Close modals
     $("#lightbox-close").addEventListener("click", closeAllModals);
     $("#media-modal-close").addEventListener("click", closeAllModals);
     $("#presskit-close").addEventListener("click", closeAllModals);
@@ -449,65 +362,18 @@
       });
     });
 
-    // Lightbox navigation
-    $("#lightbox-prev").addEventListener("click", () => openLightbox(state.lightboxIndex - 1));
-    $("#lightbox-next").addEventListener("click", () => openLightbox(state.lightboxIndex + 1));
-
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
         closeAllModals();
         if (!$("#mobile-drawer").hidden) toggleMobileDrawer(false);
       }
-      if (!$("#lightbox-modal").hidden) {
-        if (e.key === "ArrowLeft") openLightbox(state.lightboxIndex - 1);
-        if (e.key === "ArrowRight") openLightbox(state.lightboxIndex + 1);
-      }
     });
 
-    // Mobile drawer
     $("#menu-toggle").addEventListener("click", () => toggleMobileDrawer());
     $$(".mobile-nav a").forEach((link) => {
       link.addEventListener("click", () => toggleMobileDrawer(false));
     });
 
-    // Contact form mailto submission
-    $("#contact-form").addEventListener("submit", (e) => {
-      e.preventDefault();
-      const formCopy = window.I18N_DATA[state.lang].contact.form;
-      const feedback = $("#form-feedback");
-      const name = $("#f-name").value.trim();
-      const org = $("#f-org").value.trim();
-      const email = $("#f-email").value.trim();
-      const subject = $("#f-subject").value;
-      const message = $("#f-message").value.trim();
-
-      const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-      if (!name || !emailOk || !message) {
-        feedback.textContent = formCopy.errorRequired;
-        feedback.classList.add("error");
-        return;
-      }
-
-      feedback.classList.remove("error");
-      feedback.textContent = formCopy.success;
-
-      const body = [
-        `Nome: ${name}`,
-        org ? `Instituição: ${org}` : null,
-        `E-mail: ${email}`,
-        "",
-        message
-      ]
-        .filter(Boolean)
-        .join("\n");
-
-      const mailto = `mailto:${window.SITE_CONFIG.contact.email}?subject=${encodeURIComponent(
-        `[Site Cecília Massa] ${subject}`
-      )}&body=${encodeURIComponent(body)}`;
-      window.location.href = mailto;
-    });
-
-    // Header scroll shadow & active nav link
     window.addEventListener(
       "scroll",
       () => {

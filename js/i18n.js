@@ -1,200 +1,119 @@
 /**
- * Dicionário bilíngue (PT-BR / EN-US) com todo o conteúdo editorial verificado
- * a partir do acervo oficial de Cecília Massa.
+ * Dicionário bilíngue (PT-BR / EN-US) com todo o conteúdo editorial de Cecília Massa.
  */
 window.I18N_DATA = {
   pt: {
     meta: {
       title: "Cecília Massa — Mezzo-Soprano | Ópera, Concerto & Música de Câmara",
-      description: "Portfólio oficial da mezzo-soprano brasileira Cecília Massa. Ópera, repertório sinfônico e sacro, música de câmara, temporada 2026 e contato para contratações."
+      description: "Portfólio oficial da mezzo-soprano brasileira Cecília Massa. Ópera, repertório sinfônico e sacro, música de câmara e contato para contratações."
     },
     nav: {
       bio: "Biografia",
-      season: "Temporada",
+      seasons: "Temporadas",
       repertoire: "Repertório",
       media: "Mídia",
       gallery: "Galeria",
       contact: "Contato",
       menuOpen: "Abrir menu",
-      menuClose: "Fechar menu"
+      menuClose: "Fechar menu",
+      closeModal: "Fechar",
+      lightboxLabel: "Visualizador de fotografia"
     },
     hero: {
       eyebrow: "MEZZO-SOPRANO",
       firstName: "Cecília",
       lastName: "Massa",
       subtitle: "Ópera · Concerto Sinfônico · Música de Câmara",
-      quote: "Presença cênica de recorte editorial, do rigor sacro de Bach e Mozart à dramaticidade da ópera romântica e do repertório de câmara.",
-      ctaPrimary: "Explorar Repertório",
-      ctaSecondary: "Contato & Contratação",
-      marginNote: "ANDANTE ESPRESSIVO — SÃO PAULO",
-      scrollHint: "Rolar"
-    },
-    venuesStrip: {
-      label: "Palcos & Conjuntos",
-      items: [
-        "Theatro Municipal de São Paulo",
-        "Theatro São Pedro",
-        "Orquestra Sinfônica da USP (OSUSP)",
-        "Orquestra Sinfônica da UFRJ",
-        "Bachkantaten Akademie (Alemanha)",
-        "Auditório Ibirapuera"
-      ]
+      ctaContact: "Contato",
+      photoAlt: "Cecília Massa — Mezzo-Soprano, retrato editorial de perfil"
     },
     bio: {
       sectionLabel: "01 — Biografia",
       marginLabel: "TRAJETÓRIA ARTÍSTICA",
       heading: "Voz, cena e precisão estilística.",
-      photoCaption: "Cecília Massa · Retrato Editorial",
-      photoCredit: "Foto: Rafael Monteiro",
-      tabs: {
-        short: "Resumo",
-        full: "Trajetória Completa",
-        education: "Formação & Prêmios"
-      },
+      photoCaption: "Cecília Massa",
+      photoAlt: "Cecília Massa em vestido preto plissado",
       copyBtn: "Copiar Biografia",
       copiedToast: "Biografia copiada para a área de transferência.",
       pressKitBtn: "Press Kit & Fotos em Alta",
-      shortParagraphs: [
-        "Formada em Música pela UNICAMP, a mezzo-soprano brasileira Cecília Massa construiu uma trajetória sólida entre a ópera, o repertório sinfônico-sacro e a música de câmara. Em 2019, estreou como solista no Theatro Municipal de São Paulo interpretando o Magnificat de J. S. Bach sob regência do maestro Roberto Minczuk, na abertura da temporada da Orquestra Sinfônica Municipal.",
-        "Foi integrante do elenco estável do Theatro São Pedro, destacando-se como Angelina (La Cenerentola, de Rossini), Garcias (Dom Quixote, de Massenet — espetáculo vencedor dos prêmios APCA e Concerto) e Mlle Dangeville (Adriana Lecouvreur, de Cilea). Na Temporada 2026, retorna aos palcos paulistas em Cinderela Itinerante (Pauline Viardot) no Theatro São Pedro e na série Caleidoscópio Sonoro com a OSUSP.",
-        "No repertório sinfônico e sacro, atua regularmente como solista em obras de Bach, Mozart, Beethoven e Brahms ao lado de orquestras como a Sinfônica da UFRJ, Camerata Sé e Coro Luther King, além de ter integrado a Bachkantaten Akademie na Alemanha."
-      ],
-      fullParagraphs: [
-        "Graduada em Música pela Universidade Estadual de Campinas (UNICAMP), Cecília Massa transita com naturalidade técnica e expressividade cênica do barroco italiano e das cantatas de J. S. Bach ao bel canto, à ópera francesa e à canção de câmara.",
-        "Em 2016, integrou o elenco estável do Theatro São Pedro (São Paulo), interpretando Garcias na aclamada montagem de Dom Quixote de Jules Massenet — eleita Melhor Espetáculo de Ópera pelo Prêmio APCA 2016 e destaque do Prêmio CONCERTO —, Mlle Dangeville em Adriana Lecouvreur de Francesco Cilea e o papel-título de Angelina em La Cenerentola de Rossini. No mesmo ano, foi finalista do 14º Concurso Brasileiro de Canto Maria Callas.",
-        "Na esfera sinfônica e sacra, estreou como solista no Theatro Municipal de São Paulo em março de 2019 (Magnificat BWV 243 de Bach, com a Orquestra Sinfônica Municipal sob regência de Roberto Minczuk e transmissão pela TV Cultura). Apresentou a Rapsódia para Contralto Op. 53 de Brahms com a Orquestra Sinfônica da UFRJ e Coral Brasil Ensemble (reg. Fernando Malheiro), o Requiem de Mozart e a Missa em Dó Maior Op. 86 de Beethoven com a Camerata Sé e Coro Luther King no Auditório Ibirapuera, Catedral da Sé e Centro Cultural São Paulo.",
-        "Internacionalmente, integrou a Bachkantaten Akademie na Alemanha, cantando Missas e Cantatas de J. S. Bach em concertos dedicados à obra do compositor, e apresentou-se na Série Sacra de Música da Catedral de San Benito Abad, em Buenos Aires. Na Temporada 2026, participa das produções de Cinderela Itinerante (Amelinde, de Pauline Viardot) e Orfeu no Inferno pelo Theatro São Pedro, além de integrar o concerto Cantos Ancestrais da temporada Caleidoscópio Sonoro da OSUSP."
-      ],
-      educationItems: [
+      paragraphs: [
+        "Dona de uma presença cênica expressiva e de uma voz que alia rigor estilístico e densidade dramática, a mezzo-soprano brasileira Cecília Massa desenvolve uma trajetória que abrange o repertório barroco e sacro, o bel canto, a ópera francesa, a criação contemporânea e a música de câmara.",
+        "No repertório operístico, integrou a Academia de Ópera e o elenco estável do Theatro São Pedro, em São Paulo, onde interpretou personagens em produções de destaque, como Angelina (La Cenerentola, de Rossini), Mlle Dangeville (Adriana Lecouvreur, de Cilea), Garcias (Dom Quixote, de Jules Massenet), além de participações em Dido e Eneas. A montagem de Dom Quixote recebeu reconhecimento da crítica, sendo premiada pela APCA e destacada pelo Prêmio CONCERTO. Retornou ao teatro como Amor em Orfeu no Inferno, de Jacques Offenbach, e como Amelinde em Cinderela, de Pauline Viardot, na temporada de Ópera Itinerante.",
+        "Sua atuação cênica contempla também o repertório lírico e contemporâneo no Theatro Municipal de São Paulo — onde interpretou a Modista em Der Rosenkavalier, de Richard Strauss, e A Filha em O Afiador de Facas, de Piero Schlochauer, na série Ópera Fora da Caixa com a Orquestra Experimental de Repertório —, além do resgate histórico da ópera brasileira, interpretando Joana em A Noite de São João, de Elias Álvares Lobo, em montagem do Conservatório de Tatuí, obra considerada a primeira ópera brasileira em língua portuguesa.",
+        "No repertório sinfônico e sacro, estreou no Theatro Municipal de São Paulo como solista do Magnificat BWV 243, de J. S. Bach, na abertura da temporada da Orquestra Sinfônica Municipal, sob regência de Roberto Minczuk, em concerto transmitido pela TV Cultura. Apresenta-se regularmente como solista com importantes conjuntos brasileiros, entre eles a Orquestra Sinfônica da Universidade de São Paulo (OSUSP), o CoralUSP, a Orquestra Sinfônica da UFRJ, a Camerata Sé e o Coro Luther King. Entre suas atuações, destaca-se a Rapsódia para Contralto, Op. 53, de Johannes Brahms, com a Orquestra Sinfônica da UFRJ e o Coral Brasil Ensemble, sob regência de Fernando Malheiro.",
+        "Graduada em Música pela UNICAMP, integrou a Bachkantaten-Akademie, na Alemanha, sob direção de Helmuth Rilling, participando de concertos dedicados à obra de J. S. Bach. Apresentou-se também na Série Sacra da Catedral de San Benito Abad, em Buenos Aires. Foi finalista do 14º Concurso Brasileiro de Canto Maria Callas e ganhou destaque internacional ao figurar na capa da revista italiana L'Opera International Magazine, em reconhecimento à sua participação na montagem de Il Noce di Benevento."
+      ]
+    },
+    seasons: {
+      sectionLabel: "02 — Temporadas",
+      heading: "Palcos, orquestras e produções.",
+      watermark: "TEMPORADAS",
+      items: [
         {
-          year: "Formação",
-          title: "Bacharelado em Música — UNICAMP",
-          detail: "Universidade Estadual de Campinas, São Paulo."
+          category: "Sinfônico",
+          title: "Orquestra Sinfônica da USP (OSUSP) & CoralUSP",
+          role: "Cantos Ancestrais · Requiem em Ré menor, K 626 (Mozart/Süssmayr), Memento Baiano (Damião Barbosa Araújo) e Adoration (Florence Price)",
+          venue: "Centro Cultural Camargo Guarnieri · São Paulo"
         },
         {
-          year: "Alemanha",
-          title: "Bachkantaten Akademie",
-          detail: "Concertos dedicados a Missas e Cantatas de Johann Sebastian Bach."
+          category: "Ópera",
+          title: "Theatro São Pedro — Elenco Estável & Ópera Itinerante",
+          role: "Angelina (La Cenerentola), Garcias (Dom Quixote — Prêmio APCA & Prêmio CONCERTO), Mlle Dangeville (Adriana Lecouvreur), Amor (Orfeu no Inferno), Amelinde (Cinderela, de Pauline Viardot) e Dido e Eneas",
+          venue: "São Paulo e circuito estadual"
         },
         {
-          year: "2016",
-          title: "Elenco Estável — Theatro São Pedro",
-          detail: "Atuação em produções de repertório como Dom Quixote, Adriana Lecouvreur e La Cenerentola."
+          category: "Ópera & Sinfônico",
+          title: "Theatro Municipal de São Paulo",
+          role: "Solista em Magnificat BWV 243 (J. S. Bach · OSM, reg. Roberto Minczuk · TV Cultura), Modista (Der Rosenkavalier, R. Strauss) e A Filha (O Afiador de Facas, Piero Schlochauer · Ópera Fora da Caixa / OER)",
+          venue: "Theatro Municipal de São Paulo · São Paulo"
         },
         {
-          year: "2016",
-          title: "Prêmio APCA & Prêmio CONCERTO",
-          detail: "Integrante do elenco de Dom Quixote (Massenet), premiado como Melhor Espetáculo de Ópera de 2016."
+          category: "Sinfônico",
+          title: "Orquestra Sinfônica da UFRJ & Coral Brasil Ensemble",
+          role: "Rapsódia para Contralto, Op. 53 (Johannes Brahms) · Regência: Fernando Malheiro",
+          venue: "Rio de Janeiro"
         },
         {
-          year: "2016",
-          title: "14º Concurso Brasileiro de Canto Maria Callas",
-          detail: "Finalista · Recital dos Vencedores no Theatro São Pedro."
+          category: "Ópera Brasileira",
+          title: "Conservatório de Tatuí",
+          role: "Joana em A Noite de São João (Elias Álvares Lobo), primeira ópera brasileira em língua portuguesa",
+          venue: "Tatuí · São Paulo"
         },
         {
-          year: "2017",
-          title: "L'Opera International Magazine (Capa)",
-          detail: "Destaque de capa da edição de maio de 2017 pela montagem de Il Noce di Benevento."
+          category: "Sacro & Coral",
+          title: "Camerata Sé & Coro Luther King",
+          role: "Requiem em Ré menor, K 626 (W. A. Mozart) e Missa em Dó Maior, Op. 86 (Beethoven) · Regência: Martinho Lutero Galati",
+          venue: "Auditório Ibirapuera, Catedral da Sé e Centro Cultural São Paulo"
+        },
+        {
+          category: "Internacional",
+          title: "Bachkantaten-Akademie & Série Sacra",
+          role: "Missas e Cantatas de J. S. Bach (dir. Helmuth Rilling) e concertos de música sacra",
+          venue: "Alemanha · Catedral de San Benito Abad, Buenos Aires"
+        },
+        {
+          category: "Câmara",
+          title: "Recitais & Música de Câmara",
+          role: "Confissões — A Voz Feminina no Barroco Italiano (Sesc SP), Toriba Musical (Campos do Jordão) e recitais de canção francesa",
+          venue: "São Paulo"
         }
       ]
     },
-    season: {
-      sectionLabel: "02 — Temporada & Agenda",
-      heading: "Palcos recentes & marcos de concerto.",
-      watermark: "TEMPORADA",
-      filter2026: "Temporada 2026",
-      filterHistory: "Marcos Selecionados",
-      featuredTag: "Destaque · Temporada 2026",
-      featuredSeries: "OSUSP · Caleidoscópio Sonoro",
-      featuredTitle: "Cantos Ancestrais",
-      featuredMeta: "28 NOV 2026 · SÁB · 16H00 · Centro Cultural Camargo Guarnieri",
-      featuredProgramLabel: "Programa da Noite",
-      featuredProgram: [
-        { composer: "Florence Price", work: "Adoration" },
-        { composer: "Damião Barbosa Araújo", work: "Memento Baiano" },
-        { composer: "W. A. Mozart & F. X. Süssmayr", work: "Requiem em Ré menor, K 626" }
-      ],
-      items2026: [
-        {
-          date: "NOV 2026",
-          title: "Cantos Ancestrais — Requiem de Mozart",
-          role: "Mezzo-Soprano Solista · Série Caleidoscópio Sonoro",
-          venue: "Orquestra Sinfônica da USP (OSUSP) · Centro Cultural Camargo Guarnieri, São Paulo"
-        },
-        {
-          date: "SET 2026",
-          title: "Cinderela Itinerante (Pauline Viardot)",
-          role: "Amelinde · Regência: Fabrícia Medeiros · Dir. Cênica: Juliana Santos",
-          venue: "Realização Theatro São Pedro · Monte Mor, SESI Sorocaba & Sesc Taubaté"
-        },
-        {
-          date: "OUT 2026",
-          title: "Orfeu no Inferno (Jacques Offenbach)",
-          role: "Elenco · Temporada Lírica",
-          venue: "Theatro São Pedro · São Paulo"
-        },
-        {
-          date: "2026",
-          title: "Concurso Maria Callas — Registros 2026",
-          role: "Mezzo-Soprano · Gravações de Repertório",
-          venue: "São Paulo, Brasil"
-        }
-      ],
-      itemsHistory: [
-        {
-          date: "SINFÔNICO",
-          title: "Rapsódia para Contralto, Op. 53 (J. Brahms)",
-          role: "Solista · Regência: Fernando Malheiro",
-          venue: "Orquestra Sinfônica da UFRJ & Coral Brasil Ensemble"
-        },
-        {
-          date: "MAR 2019",
-          title: "O Sagrado e o Profano — Magnificat BWV 243 (J. S. Bach)",
-          role: "Mezzo-Soprano Solista · Regência: Roberto Minczuk",
-          venue: "Theatro Municipal de São Paulo · Orquestra Sinfônica Municipal & Coral Paulistano"
-        },
-        {
-          date: "NOV 2019",
-          title: "Requiem em Ré menor, K 626 (W. A. Mozart)",
-          role: "Mezzo-Soprano Solista · Regência: Martinho Lutero Galati",
-          venue: "Auditório Ibirapuera — Oscar Niemeyer · Camerata Sé & Coro Luther King"
-        },
-        {
-          date: "JUN 2019",
-          title: "Missa em Dó Maior, Op. 86 (L. van Beethoven)",
-          role: "Mezzo-Soprano Solista · Regência: Martinho Lutero Galati",
-          venue: "Catedral Metropolitana da Sé & Centro Cultural São Paulo · Camerata Sé"
-        },
-        {
-          date: "OUT 2019",
-          title: "Toriba Musical — Recital Lírico",
-          role: "Com Flávia Albano (soprano) e Antônio Luiz Barker (piano)",
-          venue: "Hotel Toriba · Sala da Lareira, Campos do Jordão"
-        },
-        {
-          date: "JUL 2018",
-          title: "Confissões — A Voz Feminina no Barroco Italiano",
-          role: "Strozzi, Caccini e Luzzaschi · Cravo, Viola da Gamba e Teorba",
-          venue: "Sesc Santana · Paróquia de Sant'Ana, São Paulo"
-        },
-        {
-          date: "2016–2017",
-          title: "La Cenerentola · Dom Quixote · Adriana Lecouvreur",
-          role: "Angelina · Garcias · Mlle Dangeville",
-          venue: "Theatro São Pedro · Elenco Estável"
-        },
-        {
-          date: "INTERNACIONAL",
-          title: "Bachkantaten Akademie & Série Sacra de Música",
-          role: "Cantatas de J. S. Bach · Concertos Sacros",
-          venue: "Alemanha · Catedral de San Benito Abad (Buenos Aires)"
-        }
-      ]
-    },
+    /* Histórico com datas preservado internamente para referência futura:
+       - 28 NOV 2026: Cantos Ancestrais (OSUSP, Centro Cultural Camargo Guarnieri)
+       - SET 2026: Cinderela Itinerante (Theatro São Pedro — Monte Mor, Sorocaba, Taubaté)
+       - OUT 2026: Orfeu no Inferno (Theatro São Pedro)
+       - MAR 2019: O Sagrado e o Profano — Magnificat (Theatro Municipal de SP)
+       - NOV 2019: Requiem de Mozart (Auditório Ibirapuera)
+       - JUN 2019: Missa em Dó Maior de Beethoven (Catedral da Sé & CCSP)
+       - OUT 2019: Toriba Musical (Hotel Toriba, Campos do Jordão)
+       - JUL 2018: Confissões (Sesc Santana)
+       - 2016–2017: Elenco Estável Theatro São Pedro
+    */
     repertoire: {
       sectionLabel: "03 — Repertório",
       marginLabel: "CATÁLOGO DE OBRAS",
-      heading: "Arquitetura vocal entre a ópera, o sacro e a câmara.",
+      heading: "Da ópera ao repertório sacro e de câmara.",
       tabs: {
         opera: "Ópera",
         symphonic: "Sinfônico & Sacro",
@@ -208,26 +127,29 @@ window.I18N_DATA = {
       opera: [
         { composer: "Gioachino Rossini", work: "La Cenerentola — Angelina", context: "Theatro São Pedro / Cia Toi Toi Toi" },
         { composer: "Gioachino Rossini", work: "Il Barbiere di Siviglia — Rosina (Una voce poco fa)", context: "Ária de Repertório · Estúdio Arsis" },
-        { composer: "Pauline Viardot", work: "Cendrillon (Cinderela Itinerante) — Amelinde", context: "Theatro São Pedro · Temporada 2026" },
-        { composer: "Jules Massenet", work: "Dom Quixote — Garcias", context: "Theatro São Pedro · Prêmio APCA 2016" },
+        { composer: "Pauline Viardot", work: "Cendrillon (Cinderela Itinerante) — Amelinde", context: "Theatro São Pedro · Ópera Itinerante" },
+        { composer: "Jules Massenet", work: "Dom Quixote — Garcias", context: "Theatro São Pedro · Prêmio APCA" },
         { composer: "Jules Massenet", work: "Werther — Charlotte (Air des lettres · Va! Laisse couler)", context: "Árias de Repertório · Estúdio Arsis & Cachuera" },
         { composer: "Francesco Cilea", work: "Adriana Lecouvreur — Mlle Dangeville", context: "Theatro São Pedro · Dir. André Heller-Lopes" },
         { composer: "Wolfgang Amadeus Mozart", work: "La Clemenza di Tito — Sesto (Parto, parto)", context: "Ária de Concerto · Estúdio Arsis" },
         { composer: "Wolfgang Amadeus Mozart", work: "Le Nozze di Figaro — Cherubino (Voi che sapete)", context: "Recital Lírico · Toriba Musical" },
         { composer: "Georges Bizet", work: "Carmen — Habanera", context: "Recital Lírico · Toriba Musical" },
-        { composer: "Jacques Offenbach", work: "Orfeu no Inferno (Orphée aux Enfers)", context: "Theatro São Pedro · Temporada 2026" },
-        { composer: "Giuseppe Balducci", work: "Il Noce di Benevento", context: "Capa da Revista L'Opera (Maio 2017)" },
+        { composer: "Jacques Offenbach", work: "Orfeu no Inferno — Amor", context: "Theatro São Pedro" },
+        { composer: "Richard Strauss", work: "Der Rosenkavalier — Modista", context: "Theatro Municipal de São Paulo" },
+        { composer: "Piero Schlochauer", work: "O Afiador de Facas — A Filha", context: "Theatro Municipal de SP · Ópera Fora da Caixa (OER)" },
+        { composer: "Elias Álvares Lobo", work: "A Noite de São João — Joana", context: "Conservatório de Tatuí" },
+        { composer: "Giuseppe Balducci", work: "Il Noce di Benevento", context: "Capa da Revista L'Opera International Magazine" },
         { composer: "Johann Strauss II", work: "Die Fledermaus — Príncipe Orlofsky (Chacun à son goût)", context: "Recital Lírico · Toriba Musical" }
       ],
       symphonic: [
         { composer: "Johann Sebastian Bach", work: "Magnificat em Ré maior, BWV 243", context: "Theatro Municipal de SP · Reg. Roberto Minczuk" },
         { composer: "Johann Sebastian Bach", work: "Cantata Ich habe genug, BWV 82", context: "Solista · Repertório Sacro" },
-        { composer: "Johann Sebastian Bach", work: "Missas e Cantatas", context: "Bachkantaten Akademie (Alemanha)" },
+        { composer: "Johann Sebastian Bach", work: "Missas e Cantatas", context: "Bachkantaten-Akademie (Alemanha)" },
         { composer: "Johannes Brahms", work: "Alto Rhapsody (Rapsódia para Contralto), Op. 53", context: "Orquestra Sinfônica da UFRJ · Reg. Fernando Malheiro" },
-        { composer: "Wolfgang Amadeus Mozart", work: "Requiem em Ré menor, K 626", context: "OSUSP (2026) & Camerata Sé / Auditório Ibirapuera" },
+        { composer: "Wolfgang Amadeus Mozart", work: "Requiem em Ré menor, K 626", context: "OSUSP & Camerata Sé / Auditório Ibirapuera" },
         { composer: "Ludwig van Beethoven", work: "Missa em Dó Maior, Op. 86", context: "Camerata Sé & Coro Luther King · Catedral da Sé" },
-        { composer: "Damião Barbosa Araújo", work: "Memento Baiano", context: "OSUSP · Série Cantos Ancestrais (2026)" },
-        { composer: "Florence Price", work: "Adoration (programa sinfônico)", context: "OSUSP · Série Cantos Ancestrais (2026)" }
+        { composer: "Damião Barbosa Araújo", work: "Memento Baiano", context: "OSUSP · Série Cantos Ancestrais" },
+        { composer: "Florence Price", work: "Adoration (programa sinfônico)", context: "OSUSP · Série Cantos Ancestrais" }
       ],
       chamber: [
         { composer: "Gabriel Fauré", work: "Les Berceaux, Op. 23 nº 1", context: "Série Canção Francesa · Voz & Piano" },
@@ -241,44 +163,51 @@ window.I18N_DATA = {
       ]
     },
     media: {
-      sectionLabel: "04 — Mídia & Registros",
-      heading: "Arquitetura para escuta e cena.",
-      intro: "Seleção curada de registros de estúdio, concertos gravados e recitais de câmara. Os espaços abaixo já estão estruturados para incorporar os links oficiais do YouTube e faixas de áudio.",
-      interludeCaption: "Rapsódia para Contralto, Op. 53 (J. Brahms) · Orquestra Sinfônica da UFRJ e Coral Brasil Ensemble · Regência: Fernando Malheiro · Foto: Vitor Jorge",
-      videosHeading: "Registros em Vídeo",
+      sectionLabel: "04 — Mídia",
+      heading: "Escuta e presença em cena.",
+      interludeCaption: "Rapsódia para Contralto, Op. 53 (J. Brahms) · Orquestra Sinfônica da UFRJ e Coral Brasil Ensemble · Regência: Fernando Malheiro",
+      interludeAlt: "Cecília Massa cantando como solista diante da Orquestra Sinfônica da UFRJ e do Coral Brasil Ensemble",
+      videosHeading: "Vídeos",
       videoBadgeReady: "Assistir",
-      videoBadgePending: "Espaço preparado · YouTube",
-      audiosHeading: "Recital em Áudio",
-      audioBadgePending: "Faixa em preparação",
-      modalPendingTitle: "Registro em preparação para publicação",
-      modalPendingText: "Este espaço já está pronto no portfólio para receber o link oficial do YouTube. Basta inserir o ID do vídeo no arquivo de configuração js/media-config.js."
+      videoBadgePending: "Em breve",
+      audiosHeading: "Áudio",
+      audioBadgePending: "Em breve",
+      modalPendingTitle: "Vídeo em breve",
+      modalPendingText: "Este vídeo estará disponível em breve no portfólio oficial."
     },
     gallery: {
       sectionLabel: "05 — Galeria & Imprensa",
-      heading: "Retratos editoriais, cena & reconhecimento.",
-      filters: {
-        all: "Todos",
-        portraits: "Retratos",
-        stage: "Palco & Bastidores",
-        press: "Cartazes & Imprensa"
+      heading: "Retrato editorial & reconhecimento.",
+      gallerySubheading: "Galeria",
+      featuredPhoto: {
+        src: "assets/images/hero-coruja-pb.jpg",
+        title: "Cecília Massa — Retrato Editorial",
+        alt: "Retrato editorial em preto e branco de Cecília Massa segurando uma pena de coruja",
+        zoomHint: "Ampliar imagem"
       },
       pressHeading: "Imprensa & Reconhecimentos",
+      pressPhoto: {
+        src: "assets/images/imprensa-lopera.jpg",
+        title: "L'Opera International Magazine — Il Noce di Benevento",
+        alt: "Capa da revista italiana L'Opera International Magazine destacando a montagem de Il Noce di Benevento",
+        zoomHint: "Ampliar capa"
+      },
       pressItems: [
         {
-          source: "Prêmio APCA 2016",
+          source: "Prêmio APCA",
           quote: "Melhor Espetáculo de Ópera por Dom Quixote (Jules Massenet) no Theatro São Pedro, com Cecília Massa no papel de Garcias."
         },
         {
-          source: "Revista CONCERTO & Prêmio Concerto",
+          source: "Revista CONCERTO & Prêmio CONCERTO",
           quote: "Destaque da temporada lírica paulistana em Dom Quixote e cobertura de Adriana Lecouvreur no Theatro São Pedro."
         },
         {
           source: "L'Opera International Magazine",
-          quote: "Capa da edição nº 16 (maio de 2017) com a montagem de Il Noce di Benevento."
+          quote: "Capa da edição internacional da revista italiana com a montagem de Il Noce di Benevento."
         },
         {
           source: "TV Cultura & Rádio Cultura FM",
-          quote: "Transmissão e destaque do concerto de abertura da temporada 2019 do Theatro Municipal de São Paulo (Magnificat de Bach)."
+          quote: "Transmissão e destaque do concerto de abertura de temporada do Theatro Municipal de São Paulo (Magnificat de Bach)."
         },
         {
           source: "Movimento.com",
@@ -288,259 +217,131 @@ window.I18N_DATA = {
           source: "14º Concurso Maria Callas",
           quote: "Finalista do tradicional concurso brasileiro de canto lírico, com apresentação no Recital dos Vencedores no Theatro São Pedro."
         }
-      ],
-      items: [
-        { src: "assets/images/hero-perfil.jpg", category: "portraits", title: "Perfil Chiaroscuro", credit: "Sessão Editorial · Acervo Oficial" },
-        { src: "assets/images/hero-coruja-pb.jpg", category: "portraits", title: "Série Pena de Coruja (P&B)", credit: "Acervo Oficial" },
-        { src: "assets/images/bio-rafael-monteiro.jpg", category: "portraits", title: "Movimento em Plissado", credit: "Foto: Rafael Monteiro" },
-        { src: "assets/images/editorial-bracos.jpg", category: "portraits", title: "Estudo em Chiaroscuro I", credit: "Acervo Oficial" },
-        { src: "assets/images/editorial-maos-pb.jpg", category: "portraits", title: "Estudo em Preto e Branco", credit: "Acervo Oficial" },
-        { src: "assets/images/editorial-olhar.jpg", category: "portraits", title: "Estudo em Chiaroscuro II", credit: "Acervo Oficial" },
-        { src: "assets/images/editorial-branco-pb.jpg", category: "portraits", title: "Retrato de Galeria", credit: "Acervo Oficial" },
-        { src: "assets/images/editorial-carmim.jpg", category: "portraits", title: "Retrato Carmim", credit: "Acervo Oficial" },
-        { src: "assets/images/palco-ufrj.jpg", category: "stage", title: "Rapsódia para Contralto — Orquestra Sinfônica da UFRJ", credit: "Foto: Vitor Jorge" },
-        { src: "assets/images/palco-municipal-bastidores.jpg", category: "stage", title: "Camarim · Theatro Municipal de São Paulo (Magnificat)", credit: "Foto: Rafael Nikko" },
-        { src: "assets/images/cartaz-cantos-ancestrais.jpg", category: "press", title: "Cartaz Cantos Ancestrais · Série Concertos Especiais 2026", credit: "OSUSP · Camargo Guarnieri" },
-        { src: "assets/images/cartaz-cantos-ancestrais-pb.jpg", category: "press", title: "Cartaz Cantos Ancestrais (Edição P&B)", credit: "OSUSP · Camargo Guarnieri" },
-        { src: "assets/images/imprensa-lopera.jpg", category: "press", title: "Capa L'Opera International Magazine (Maio 2017)", credit: "Il Noce di Benevento" },
-        { src: "assets/images/imprensa-don-quixote.jpg", category: "press", title: "Dom Quixote — Prêmio APCA & Prêmio CONCERTO", credit: "Theatro São Pedro" }
       ]
     },
     contact: {
-      sectionLabel: "06 — Contato & Contratação",
+      sectionLabel: "06 — Contato",
       heading: "Convites artísticos, concertos e imprensa.",
-      intro: "Para solicitações de temporadas de ópera, concertos sinfônicos, recitais de câmara ou entrevistas, utilize o contato direto ou envie sua mensagem.",
-      directLabel: "Contato Direto",
+      intro: "Para convites de temporadas de ópera, concertos sinfônicos, recitais de câmara ou solicitações de imprensa, entre em contato diretamente pelos canais abaixo.",
+      photoAlt: "Retrato em chiaroscuro de Cecília Massa",
       emailLabel: "E-mail Profissional",
       copyEmail: "Copiar e-mail",
       emailCopied: "E-mail copiado.",
       socialLabel: "Canais Oficiais",
-      pressKitLink: "Baixar Press Kit & Fotos",
-      form: {
-        name: "Nome completo",
-        namePlaceholder: "Seu nome",
-        org: "Teatro, Orquestra ou Instituição",
-        orgPlaceholder: "Opcional",
-        email: "E-mail",
-        emailPlaceholder: "nome@instituicao.com",
-        subject: "Natureza do contato",
-        subjects: [
-          "Temporada de Ópera",
-          "Concerto Sinfônico / Oratório",
-          "Recital & Música de Câmara",
-          "Imprensa & Entrevistas"
-        ],
-        message: "Mensagem",
-        messagePlaceholder: "Datas previstas, repertório ou informações do projeto...",
-        submit: "Enviar Mensagem",
-        success: "Mensagem preparada! Seu aplicativo de e-mail será aberto para concluir o envio, ou copie diretamente o endereço ao lado.",
-        errorRequired: "Por favor, preencha nome, e-mail válido e mensagem."
-      }
+      pressKitLink: "Press Kit & Fotos em Alta"
     },
     pressModal: {
       title: "Press Kit & Fotografias em Alta",
-      subtitle: "Material curado para programas de concerto, divulgação institucional e imprensa. Ao utilizar as imagens, mantenha os créditos fotográficos.",
+      subtitle: "Material curado para programas de concerto, divulgação institucional e imprensa.",
       download: "Baixar JPG",
       close: "Fechar"
     },
     footer: {
-      rights: "© 2026 Cecília Massa · Mezzo-Soprano. Todos os direitos reservados.",
-      credits: "Direção Editorial · Créditos fotográficos: Rafael Monteiro, Vitor Jorge, Rafael Nikko, Gustavo Almeida e Heloisa Bortz."
+      rights: "© 2026 Cecília Massa · Mezzo-Soprano."
     }
   },
 
   en: {
     meta: {
       title: "Cecília Massa — Mezzo-Soprano | Opera, Symphonic & Chamber Music",
-      description: "Official portfolio of Brazilian mezzo-soprano Cecília Massa. Opera, sacred & symphonic repertoire, chamber music, 2026 season, and booking inquiries."
+      description: "Official portfolio of Brazilian mezzo-soprano Cecília Massa. Opera, sacred & symphonic repertoire, chamber music, and booking inquiries."
     },
     nav: {
       bio: "Biography",
-      season: "Season",
+      seasons: "Seasons",
       repertoire: "Repertoire",
       media: "Media",
       gallery: "Gallery",
       contact: "Contact",
       menuOpen: "Open menu",
-      menuClose: "Close menu"
+      menuClose: "Close menu",
+      closeModal: "Close",
+      lightboxLabel: "Photograph viewer"
     },
     hero: {
       eyebrow: "MEZZO-SOPRANO",
       firstName: "Cecília",
       lastName: "Massa",
       subtitle: "Opera · Symphonic Concert · Chamber Music",
-      quote: "Stage presence shaped by editorial rigor — bridging the sacred architecture of Bach and Mozart with romantic opera and intimate chamber song.",
-      ctaPrimary: "Explore Repertoire",
-      ctaSecondary: "Booking & Inquiries",
-      marginNote: "ANDANTE ESPRESSIVO — SÃO PAULO",
-      scrollHint: "Scroll"
-    },
-    venuesStrip: {
-      label: "Selected Houses & Ensembles",
-      items: [
-        "Theatro Municipal de São Paulo",
-        "Theatro São Pedro",
-        "USP Symphony Orchestra (OSUSP)",
-        "UFRJ Symphony Orchestra",
-        "Bachkantaten Akademie (Germany)",
-        "Auditório Ibirapuera"
-      ]
+      ctaContact: "Contact",
+      photoAlt: "Cecília Massa — Mezzo-Soprano, editorial profile portrait"
     },
     bio: {
       sectionLabel: "01 — Biography",
       marginLabel: "ARTISTIC PROFILE",
       heading: "Voice, stagecraft, and stylistic precision.",
-      photoCaption: "Cecília Massa · Editorial Portrait",
-      photoCredit: "Photo: Rafael Monteiro",
-      tabs: {
-        short: "Summary",
-        full: "Full Biography",
-        education: "Education & Honors"
-      },
+      photoCaption: "Cecília Massa",
+      photoAlt: "Cecília Massa in a pleated black dress",
       copyBtn: "Copy Biography",
       copiedToast: "Biography copied to clipboard.",
       pressKitBtn: "Press Kit & Hi-Res Photos",
-      shortParagraphs: [
-        "A Music graduate from the State University of Campinas (UNICAMP), Brazilian mezzo-soprano Cecília Massa has built a distinguished career across opera, sacred and symphonic repertoire, and chamber music. In 2019, she made her soloist debut at Theatro Municipal de São Paulo performing J. S. Bach's Magnificat under Maestro Roberto Minczuk for the Municipal Symphony Orchestra's season opening.",
-        "As a resident company artist at Theatro São Pedro, she earned acclaim as Angelina (Rossini's La Cenerentola), Garcias (Massenet's Don Quichotte — winner of the APCA and Concerto Awards for Best Opera), and Mlle Dangeville (Cilea's Adriana Lecouvreur). In the 2026 season, she appears in Pauline Viardot's Cinderela Itinerante at Theatro São Pedro and in OSUSP's Caleidoscópio Sonoro series.",
-        "On the concert stage, she regularly performs works by Bach, Mozart, Beethoven, and Brahms with orchestras such as the UFRJ Symphony Orchestra, Camerata Sé, and Coro Luther King, following her earlier residency with the Bachkantaten Akademie in Germany."
-      ],
-      fullParagraphs: [
-        "Trained in Music at the State University of Campinas (UNICAMP), Cecília Massa moves with stylistic command from the Italian Baroque and the cantatas of J. S. Bach to bel canto, French grand and lyric opera, and chamber mélodie.",
-        "In 2016, she joined the resident ensemble of Theatro São Pedro in São Paulo, singing Garcias in Jules Massenet's Don Quichotte (awarded Best Opera Production of 2016 by APCA and Prêmio CONCERTO), Mlle Dangeville in Francesco Cilea's Adriana Lecouvreur, and the title role of Angelina in Rossini's La Cenerentola. That same year, she was a finalist at the 14th Maria Callas Brazilian Singing Competition.",
-        "Her symphonic and sacred engagements include her 2019 soloist debut at Theatro Municipal de São Paulo in Bach's Magnificat (BWV 243) with the Orquestra Sinfônica Municipal led by Roberto Minczuk and broadcast by TV Cultura; Brahms's Alto Rhapsody Op. 53 with the UFRJ Symphony Orchestra and Coral Brasil Ensemble under Fernando Malheiro; and Mozart's Requiem and Beethoven's Mass in C Major Op. 86 with Camerata Sé and Coro Luther King at Auditório Ibirapuera, Catedral da Sé, and Centro Cultural São Paulo.",
-        "Internationally, she performed Bach Masses and Cantatas in Germany as a member of the Bachkantaten Akademie and appeared in the Sacred Music Series at San Benito Abad Cathedral in Buenos Aires. In 2026, she sings Amelinde in Pauline Viardot's Cinderela Itinerante and appears in Offenbach's Orpheus in the Underworld with Theatro São Pedro, alongside OSUSP's Cantos Ancestrais concert program."
-      ],
-      educationItems: [
-        {
-          year: "Degree",
-          title: "B.Mus. in Music — UNICAMP",
-          detail: "State University of Campinas, São Paulo, Brazil."
-        },
-        {
-          year: "Germany",
-          title: "Bachkantaten Akademie",
-          detail: "Concert performances of J. S. Bach Masses and Cantatas."
-        },
-        {
-          year: "2016",
-          title: "Resident Ensemble — Theatro São Pedro",
-          detail: "Featured roles in Don Quichotte, Adriana Lecouvreur, and La Cenerentola."
-        },
-        {
-          year: "2016",
-          title: "APCA Award & Prêmio CONCERTO",
-          detail: "Cast member of Don Quichotte (Massenet), named Best Opera Production of 2016."
-        },
-        {
-          year: "2016",
-          title: "14th Maria Callas Brazilian Singing Competition",
-          detail: "Finalist · Winners' Recital at Theatro São Pedro."
-        },
-        {
-          year: "2017",
-          title: "L'Opera International Magazine (Cover)",
-          detail: "Featured on the May 2017 cover for the production of Il Noce di Benevento."
-        }
+      paragraphs: [
+        "Brazilian mezzo-soprano Cecília Massa is recognized for her expressive stage presence and a voice that combines stylistic precision with dramatic depth. Her repertoire encompasses Baroque and sacred music, bel canto, French opera, contemporary works, and chamber music.",
+        "In the operatic repertoire, she was a member of the Opera Academy and resident ensemble of Theatro São Pedro in São Paulo, where she performed in notable productions, including Angelina in Rossini's La Cenerentola, Mlle Dangeville in Cilea's Adriana Lecouvreur, and Garcias in Jules Massenet's Don Quichotte, as well as appearing in Dido and Aeneas. The production of Don Quichotte received critical recognition, winning the APCA Award and earning distinction from the CONCERTO Awards. She returned to the theatre as Amor in Jacques Offenbach's Orphée aux Enfers and Amelinde in Pauline Viardot's Cendrillon, as part of the Ópera Itinerante season.",
+        "Her stage work also spans major operatic and contemporary productions at Theatro Municipal de São Paulo — where she performed the Modiste in Richard Strauss's Der Rosenkavalier and A Filha in Piero Schlochauer's O Afiador de Facas for the Ópera Fora da Caixa series with the Orquestra Experimental de Repertório — as well as the historical revival of Brazilian opera, performing Joana in Elias Álvares Lobo's A Noite de São João with the Conservatório de Tatuí, regarded as the first Brazilian opera written in Portuguese.",
+        "In the symphonic and sacred repertoire, she made her debut as a soloist at Theatro Municipal de São Paulo in J. S. Bach's Magnificat, BWV 243, for the season opening of the Orquestra Sinfônica Municipal, conducted by Roberto Minczuk, in a concert broadcast by TV Cultura. She appears regularly as a soloist with leading Brazilian ensembles, including the University of São Paulo Symphony Orchestra (OSUSP), CoralUSP, the UFRJ Symphony Orchestra, Camerata Sé, and Coro Luther King. Her performances include Brahms's Alto Rhapsody, Op. 53, with the UFRJ Symphony Orchestra and Coral Brasil Ensemble, conducted by Fernando Malheiro.",
+        "A Music graduate of UNICAMP, she was a member of the Bachkantaten-Akademie in Germany, under the direction of Helmuth Rilling, performing works by J. S. Bach. She has also appeared in the Sacred Music Series at the Cathedral of San Benito Abad in Buenos Aires. She was a finalist in the 14th Maria Callas Brazilian Singing Competition and received international recognition with a cover feature in Italy's L'Opera International Magazine for her participation in the production of Il Noce di Benevento."
       ]
     },
-    season: {
-      sectionLabel: "02 — Season & Highlights",
-      heading: "Recent engagements & concert milestones.",
-      watermark: "SEASON",
-      filter2026: "2026 Season",
-      filterHistory: "Selected Milestones",
-      featuredTag: "Featured · 2026 Season",
-      featuredSeries: "OSUSP · Caleidoscópio Sonoro",
-      featuredTitle: "Cantos Ancestrais",
-      featuredMeta: "28 NOV 2026 · SAT · 16:00 · Centro Cultural Camargo Guarnieri",
-      featuredProgramLabel: "Concert Program",
-      featuredProgram: [
-        { composer: "Florence Price", work: "Adoration" },
-        { composer: "Damião Barbosa Araújo", work: "Memento Baiano" },
-        { composer: "W. A. Mozart & F. X. Süssmayr", work: "Requiem in D minor, K 626" }
-      ],
-      items2026: [
+    seasons: {
+      sectionLabel: "02 — Seasons",
+      heading: "Stages, orchestras, and productions.",
+      watermark: "SEASONS",
+      items: [
         {
-          date: "NOV 2026",
-          title: "Cantos Ancestrais — Mozart's Requiem",
-          role: "Mezzo-Soprano Soloist · Caleidoscópio Sonoro Series",
-          venue: "USP Symphony Orchestra (OSUSP) · Centro Cultural Camargo Guarnieri, São Paulo"
+          category: "Symphonic",
+          title: "University of São Paulo Symphony Orchestra (OSUSP) & CoralUSP",
+          role: "Cantos Ancestrais · Requiem in D minor, K 626 (Mozart/Süssmayr), Memento Baiano (Damião Barbosa Araújo) & Adoration (Florence Price)",
+          venue: "Centro Cultural Camargo Guarnieri · São Paulo"
         },
         {
-          date: "SEP 2026",
-          title: "Cinderela Itinerante (Pauline Viardot)",
-          role: "Amelinde · Conductor: Fabrícia Medeiros · Stage Director: Juliana Santos",
-          venue: "Theatro São Pedro Touring Production · Monte Mor, Sorocaba & Taubaté"
+          category: "Opera",
+          title: "Theatro São Pedro — Resident Ensemble & Ópera Itinerante",
+          role: "Angelina (La Cenerentola), Garcias (Don Quichotte — APCA & CONCERTO Awards), Mlle Dangeville (Adriana Lecouvreur), Amor (Orphée aux Enfers), Amelinde (Pauline Viardot's Cendrillon) & Dido and Aeneas",
+          venue: "São Paulo & regional touring circuit"
         },
         {
-          date: "OCT 2026",
-          title: "Orpheus in the Underworld (Jacques Offenbach)",
-          role: "Cast · Lyric Season",
-          venue: "Theatro São Pedro · São Paulo"
+          category: "Opera & Symphonic",
+          title: "Theatro Municipal de São Paulo",
+          role: "Soloist in Magnificat BWV 243 (J. S. Bach · OSM, cond. Roberto Minczuk · TV Cultura), Modiste (Der Rosenkavalier, R. Strauss) & A Filha (O Afiador de Facas, Piero Schlochauer · Ópera Fora da Caixa / OER)",
+          venue: "Theatro Municipal de São Paulo · São Paulo"
         },
         {
-          date: "2026",
-          title: "Maria Callas Competition — 2026 Recordings",
-          role: "Mezzo-Soprano · Repertoire Sessions",
-          venue: "São Paulo, Brazil"
-        }
-      ],
-      itemsHistory: [
-        {
-          date: "SYMPHONIC",
-          title: "Alto Rhapsody, Op. 53 (J. Brahms)",
-          role: "Soloist · Conductor: Fernando Malheiro",
-          venue: "UFRJ Symphony Orchestra & Coral Brasil Ensemble"
+          category: "Symphonic",
+          title: "UFRJ Symphony Orchestra & Coral Brasil Ensemble",
+          role: "Alto Rhapsody, Op. 53 (Johannes Brahms) · Conductor: Fernando Malheiro",
+          venue: "Rio de Janeiro"
         },
         {
-          date: "MAR 2019",
-          title: "The Sacred & The Profane — Magnificat BWV 243 (J. S. Bach)",
-          role: "Mezzo-Soprano Soloist · Conductor: Roberto Minczuk",
-          venue: "Theatro Municipal de São Paulo · Municipal Symphony Orchestra & Coral Paulistano"
+          category: "Brazilian Opera",
+          title: "Conservatório de Tatuí",
+          role: "Joana in A Noite de São João (Elias Álvares Lobo), regarded as the first Brazilian opera written in Portuguese",
+          venue: "Tatuí · São Paulo"
         },
         {
-          date: "NOV 2019",
-          title: "Requiem in D minor, K 626 (W. A. Mozart)",
-          role: "Mezzo-Soprano Soloist · Conductor: Martinho Lutero Galati",
-          venue: "Auditório Ibirapuera — Oscar Niemeyer · Camerata Sé & Coro Luther King"
+          category: "Sacred & Choral",
+          title: "Camerata Sé & Coro Luther King",
+          role: "Requiem in D minor, K 626 (W. A. Mozart) & Mass in C Major, Op. 86 (Beethoven) · Conductor: Martinho Lutero Galati",
+          venue: "Auditório Ibirapuera, Catedral da Sé & Centro Cultural São Paulo"
         },
         {
-          date: "JUN 2019",
-          title: "Mass in C Major, Op. 86 (L. van Beethoven)",
-          role: "Mezzo-Soprano Soloist · Conductor: Martinho Lutero Galati",
-          venue: "Catedral da Sé & Centro Cultural São Paulo · Camerata Sé"
+          category: "International",
+          title: "Bachkantaten-Akademie & Sacred Music Series",
+          role: "J. S. Bach Masses and Cantatas (dir. Helmuth Rilling) & sacred concert performances",
+          venue: "Germany · Cathedral of San Benito Abad, Buenos Aires"
         },
         {
-          date: "OCT 2019",
-          title: "Toriba Musical — Lyric Recital",
-          role: "With Flávia Albano (soprano) and Antônio Luiz Barker (piano)",
-          venue: "Hotel Toriba · Campos do Jordão"
-        },
-        {
-          date: "JUL 2018",
-          title: "Confissões — The Female Voice in the Italian Baroque",
-          role: "Strozzi, Caccini & Luzzaschi · Harpsichord, Viola da Gamba & Theorbo",
-          venue: "Sesc Santana · Paróquia de Sant'Ana, São Paulo"
-        },
-        {
-          date: "2016–2017",
-          title: "La Cenerentola · Don Quichotte · Adriana Lecouvreur",
-          role: "Angelina · Garcias · Mlle Dangeville",
-          venue: "Theatro São Pedro · Resident Cast"
-        },
-        {
-          date: "INTERNATIONAL",
-          title: "Bachkantaten Akademie & Sacred Music Series",
-          role: "J. S. Bach Cantatas · Sacred Concerts",
-          venue: "Germany · San Benito Abad Cathedral (Buenos Aires)"
+          category: "Chamber",
+          title: "Recitals & Chamber Music",
+          role: "Confissões — The Female Voice in the Italian Baroque (Sesc SP), Toriba Musical (Campos do Jordão) & French mélodie recitals",
+          venue: "São Paulo"
         }
       ]
     },
     repertoire: {
       sectionLabel: "03 — Repertoire",
       marginLabel: "CATALOGUE OF WORKS",
-      heading: "Vocal architecture across opera, sacred, and chamber.",
+      heading: "From opera to sacred and chamber repertoire.",
       tabs: {
         opera: "Opera",
         symphonic: "Symphonic & Sacred",
@@ -554,26 +355,29 @@ window.I18N_DATA = {
       opera: [
         { composer: "Gioachino Rossini", work: "La Cenerentola — Angelina", context: "Theatro São Pedro / Cia Toi Toi Toi" },
         { composer: "Gioachino Rossini", work: "Il Barbiere di Siviglia — Rosina (Una voce poco fa)", context: "Repertoire Aria · Estúdio Arsis" },
-        { composer: "Pauline Viardot", work: "Cendrillon (Cinderela Itinerante) — Amelinde", context: "Theatro São Pedro · 2026 Season" },
-        { composer: "Jules Massenet", work: "Don Quichotte — Garcias", context: "Theatro São Pedro · 2016 APCA Award" },
+        { composer: "Pauline Viardot", work: "Cendrillon (Cinderela Itinerante) — Amelinde", context: "Theatro São Pedro · Ópera Itinerante" },
+        { composer: "Jules Massenet", work: "Don Quichotte — Garcias", context: "Theatro São Pedro · APCA Award" },
         { composer: "Jules Massenet", work: "Werther — Charlotte (Air des lettres · Va! Laisse couler)", context: "Repertoire Arias · Estúdio Arsis & Cachuera" },
         { composer: "Francesco Cilea", work: "Adriana Lecouvreur — Mlle Dangeville", context: "Theatro São Pedro · Dir. André Heller-Lopes" },
         { composer: "Wolfgang Amadeus Mozart", work: "La Clemenza di Tito — Sesto (Parto, parto)", context: "Concert Aria · Estúdio Arsis" },
         { composer: "Wolfgang Amadeus Mozart", work: "Le Nozze di Figaro — Cherubino (Voi che sapete)", context: "Lyric Recital · Toriba Musical" },
         { composer: "Georges Bizet", work: "Carmen — Habanera", context: "Lyric Recital · Toriba Musical" },
-        { composer: "Jacques Offenbach", work: "Orpheus in the Underworld (Orphée aux Enfers)", context: "Theatro São Pedro · 2026 Season" },
-        { composer: "Giuseppe Balducci", work: "Il Noce di Benevento", context: "L'Opera Magazine Cover (May 2017)" },
+        { composer: "Jacques Offenbach", work: "Orphée aux Enfers — Amor", context: "Theatro São Pedro" },
+        { composer: "Richard Strauss", work: "Der Rosenkavalier — Modiste", context: "Theatro Municipal de São Paulo" },
+        { composer: "Piero Schlochauer", work: "O Afiador de Facas — A Filha", context: "Theatro Municipal de SP · Ópera Fora da Caixa (OER)" },
+        { composer: "Elias Álvares Lobo", work: "A Noite de São João — Joana", context: "Conservatório de Tatuí" },
+        { composer: "Giuseppe Balducci", work: "Il Noce di Benevento", context: "L'Opera International Magazine Cover" },
         { composer: "Johann Strauss II", work: "Die Fledermaus — Prince Orlofsky (Chacun à son goût)", context: "Lyric Recital · Toriba Musical" }
       ],
       symphonic: [
         { composer: "Johann Sebastian Bach", work: "Magnificat in D major, BWV 243", context: "Theatro Municipal de SP · Cond. Roberto Minczuk" },
         { composer: "Johann Sebastian Bach", work: "Cantata Ich habe genug, BWV 82", context: "Soloist · Sacred Repertoire" },
-        { composer: "Johann Sebastian Bach", work: "Masses and Cantatas", context: "Bachkantaten Akademie (Germany)" },
+        { composer: "Johann Sebastian Bach", work: "Masses and Cantatas", context: "Bachkantaten-Akademie (Germany)" },
         { composer: "Johannes Brahms", work: "Alto Rhapsody, Op. 53", context: "UFRJ Symphony Orchestra · Cond. Fernando Malheiro" },
-        { composer: "Wolfgang Amadeus Mozart", work: "Requiem in D minor, K 626", context: "OSUSP (2026) & Camerata Sé / Auditório Ibirapuera" },
+        { composer: "Wolfgang Amadeus Mozart", work: "Requiem in D minor, K 626", context: "OSUSP & Camerata Sé / Auditório Ibirapuera" },
         { composer: "Ludwig van Beethoven", work: "Mass in C Major, Op. 86", context: "Camerata Sé & Coro Luther King · Catedral da Sé" },
-        { composer: "Damião Barbosa Araújo", work: "Memento Baiano", context: "OSUSP · Cantos Ancestrais Series (2026)" },
-        { composer: "Florence Price", work: "Adoration (symphonic program)", context: "OSUSP · Cantos Ancestrais Series (2026)" }
+        { composer: "Damião Barbosa Araújo", work: "Memento Baiano", context: "OSUSP · Cantos Ancestrais Series" },
+        { composer: "Florence Price", work: "Adoration (symphonic program)", context: "OSUSP · Cantos Ancestrais Series" }
       ],
       chamber: [
         { composer: "Gabriel Fauré", work: "Les Berceaux, Op. 23 No. 1", context: "French Song Series · Voice & Piano" },
@@ -587,44 +391,51 @@ window.I18N_DATA = {
       ]
     },
     media: {
-      sectionLabel: "04 — Media & Recordings",
-      heading: "Curated spaces for listening and stage.",
-      intro: "A curated archive of studio sessions, broadcast concerts, and chamber recitals. The slots below are ready to embed official YouTube videos and audio tracks.",
-      interludeCaption: "Alto Rhapsody, Op. 53 (J. Brahms) · UFRJ Symphony Orchestra & Coral Brasil Ensemble · Conductor: Fernando Malheiro · Photo: Vitor Jorge",
-      videosHeading: "Video Performances",
+      sectionLabel: "04 — Media",
+      heading: "Listening and stage presence.",
+      interludeCaption: "Alto Rhapsody, Op. 53 (J. Brahms) · UFRJ Symphony Orchestra & Coral Brasil Ensemble · Conductor: Fernando Malheiro",
+      interludeAlt: "Cecília Massa performing as soloist with the UFRJ Symphony Orchestra and Coral Brasil Ensemble",
+      videosHeading: "Videos",
       videoBadgeReady: "Watch",
-      videoBadgePending: "Slot ready · YouTube",
-      audiosHeading: "Audio Recital",
-      audioBadgePending: "Track slot ready",
-      modalPendingTitle: "Recording slot prepared for release",
-      modalPendingText: "This portfolio slot is ready for an official YouTube link. Add the video ID inside js/media-config.js whenever ready to publish."
+      videoBadgePending: "Coming soon",
+      audiosHeading: "Audio",
+      audioBadgePending: "Coming soon",
+      modalPendingTitle: "Video coming soon",
+      modalPendingText: "This video will be available soon in the official portfolio."
     },
     gallery: {
       sectionLabel: "05 — Gallery & Press",
-      heading: "Editorial portraits, stagecraft & acclaim.",
-      filters: {
-        all: "All",
-        portraits: "Portraits",
-        stage: "Stage & Backstage",
-        press: "Posters & Press"
+      heading: "Editorial portrait & acclaim.",
+      gallerySubheading: "Gallery",
+      featuredPhoto: {
+        src: "assets/images/hero-coruja-pb.jpg",
+        title: "Cecília Massa — Editorial Portrait",
+        alt: "Black-and-white editorial portrait of Cecília Massa holding an owl feather",
+        zoomHint: "View full image"
       },
       pressHeading: "Press & Recognition",
+      pressPhoto: {
+        src: "assets/images/imprensa-lopera.jpg",
+        title: "L'Opera International Magazine — Il Noce di Benevento",
+        alt: "Cover of Italy's L'Opera International Magazine featuring the production of Il Noce di Benevento",
+        zoomHint: "View cover"
+      },
       pressItems: [
         {
-          source: "APCA Award 2016",
+          source: "APCA Award",
           quote: "Best Opera Production for Jules Massenet's Don Quichotte at Theatro São Pedro, featuring Cecília Massa as Garcias."
         },
         {
-          source: "Revista CONCERTO & Concerto Award",
-          quote: "Season highlight for Don Quichotte and featured coverage of Adriana Lecouvreur at Theatro São Pedro."
+          source: "Revista CONCERTO & CONCERTO Awards",
+          quote: "Highlight of the São Paulo lyric season in Don Quichotte and featured coverage of Adriana Lecouvreur at Theatro São Pedro."
         },
         {
           source: "L'Opera International Magazine",
-          quote: "Cover feature of Issue No. 16 (May 2017) showcasing the production of Il Noce di Benevento."
+          quote: "International cover feature in the Italian opera publication for the production of Il Noce di Benevento."
         },
         {
           source: "TV Cultura & Rádio Cultura FM",
-          quote: "Broadcast and feature coverage of the 2019 season-opening concert at Theatro Municipal de São Paulo (Bach's Magnificat)."
+          quote: "Broadcast and feature coverage of the season-opening concert at Theatro Municipal de São Paulo (Bach's Magnificat)."
         },
         {
           source: "Movimento.com",
@@ -634,64 +445,27 @@ window.I18N_DATA = {
           source: "14th Maria Callas Competition",
           quote: "Finalist at the prestigious Brazilian lyric singing competition, performing at the Winners' Recital at Theatro São Pedro."
         }
-      ],
-      items: [
-        { src: "assets/images/hero-perfil.jpg", category: "portraits", title: "Chiaroscuro Profile", credit: "Editorial Session · Official Archive" },
-        { src: "assets/images/hero-coruja-pb.jpg", category: "portraits", title: "Owl Feather Series (B&W)", credit: "Official Archive" },
-        { src: "assets/images/bio-rafael-monteiro.jpg", category: "portraits", title: "Pleated Movement", credit: "Photo: Rafael Monteiro" },
-        { src: "assets/images/editorial-bracos.jpg", category: "portraits", title: "Chiaroscuro Study I", credit: "Official Archive" },
-        { src: "assets/images/editorial-maos-pb.jpg", category: "portraits", title: "Monochrome Study", credit: "Official Archive" },
-        { src: "assets/images/editorial-olhar.jpg", category: "portraits", title: "Chiaroscuro Study II", credit: "Official Archive" },
-        { src: "assets/images/editorial-branco-pb.jpg", category: "portraits", title: "Gallery Portrait", credit: "Official Archive" },
-        { src: "assets/images/editorial-carmim.jpg", category: "portraits", title: "Crimson Portrait", credit: "Official Archive" },
-        { src: "assets/images/palco-ufrj.jpg", category: "stage", title: "Alto Rhapsody — UFRJ Symphony Orchestra", credit: "Photo: Vitor Jorge" },
-        { src: "assets/images/palco-municipal-bastidores.jpg", category: "stage", title: "Dressing Room · Theatro Municipal de São Paulo (Magnificat)", credit: "Photo: Rafael Nikko" },
-        { src: "assets/images/cartaz-cantos-ancestrais.jpg", category: "press", title: "Cantos Ancestrais Poster · 2026 Special Concert Series", credit: "OSUSP · Camargo Guarnieri" },
-        { src: "assets/images/cartaz-cantos-ancestrais-pb.jpg", category: "press", title: "Cantos Ancestrais Poster (B&W Edition)", credit: "OSUSP · Camargo Guarnieri" },
-        { src: "assets/images/imprensa-lopera.jpg", category: "press", title: "L'Opera International Magazine Cover (May 2017)", credit: "Il Noce di Benevento" },
-        { src: "assets/images/imprensa-don-quixote.jpg", category: "press", title: "Don Quichotte — APCA & CONCERTO Awards", credit: "Theatro São Pedro" }
       ]
     },
     contact: {
-      sectionLabel: "06 — Contact & Booking",
+      sectionLabel: "06 — Contact",
       heading: "Artistic engagements, concerts & press.",
-      intro: "For opera productions, symphonic concerts, chamber recitals, or press inquiries, reach out directly or send a message below.",
-      directLabel: "Direct Contact",
+      intro: "For opera productions, symphonic concerts, chamber recitals, or press inquiries, please reach out directly through the channels below.",
+      photoAlt: "Chiaroscuro portrait of Cecília Massa",
       emailLabel: "Professional E-mail",
       copyEmail: "Copy e-mail",
       emailCopied: "E-mail copied.",
       socialLabel: "Official Channels",
-      pressKitLink: "Download Press Kit & Photos",
-      form: {
-        name: "Full name",
-        namePlaceholder: "Your name",
-        org: "Opera House, Orchestra or Institution",
-        orgPlaceholder: "Optional",
-        email: "E-mail",
-        emailPlaceholder: "name@institution.com",
-        subject: "Inquiry type",
-        subjects: [
-          "Opera Production",
-          "Symphonic Concert / Oratorio",
-          "Recital & Chamber Music",
-          "Press & Interviews"
-        ],
-        message: "Message",
-        messagePlaceholder: "Proposed dates, repertoire, or project details...",
-        submit: "Send Message",
-        success: "Message prepared! Your mail client will open to send, or you can copy the e-mail address directly.",
-        errorRequired: "Please fill in your name, a valid e-mail, and a message."
-      }
+      pressKitLink: "Press Kit & Hi-Res Photos"
     },
     pressModal: {
       title: "Press Kit & High-Resolution Photographs",
-      subtitle: "Curated images for concert programs, institutional press, and media features. Please include photographer credits when publishing.",
+      subtitle: "Curated photographs for concert programs, institutional releases, and press.",
       download: "Download JPG",
       close: "Close"
     },
     footer: {
-      rights: "© 2026 Cecília Massa · Mezzo-Soprano. All rights reserved.",
-      credits: "Editorial Direction · Photography credits: Rafael Monteiro, Vitor Jorge, Rafael Nikko, Gustavo Almeida & Heloisa Bortz."
+      rights: "© 2026 Cecília Massa · Mezzo-Soprano."
     }
   }
 };
