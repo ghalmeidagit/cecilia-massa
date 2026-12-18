@@ -30,7 +30,7 @@ window.SITE_CONFIG = {
         en: "Estúdio Arsis · Portfolio Recording"
       },
       year: "2020",
-      posterImage: "assets/images/editorial-carmim.jpg",
+      posterImage: "assets/images/palco-adriana-leque.jpg",
       youtubeId: ""
     },
     {
@@ -46,7 +46,7 @@ window.SITE_CONFIG = {
         en: "Estúdio Arsis · Voice & Piano"
       },
       year: "2020",
-      posterImage: "assets/images/editorial-bracos.jpg",
+      posterImage: "assets/images/palco-ufrj-canto.jpg",
       youtubeId: ""
     },
     {
@@ -62,7 +62,7 @@ window.SITE_CONFIG = {
         en: "Estúdio Arsis · Competition & Portfolio"
       },
       year: "2021",
-      posterImage: "assets/images/hero-perfil.jpg",
+      posterImage: "assets/images/palco-adriana-cena.jpg",
       youtubeId: ""
     },
     {
@@ -78,7 +78,7 @@ window.SITE_CONFIG = {
         en: "Theatro Municipal de São Paulo · TV Cultura"
       },
       year: "2019",
-      posterImage: "assets/images/palco-municipal-bastidores.jpg",
+      posterImage: "assets/images/palco-barroco-cravo.jpg",
       youtubeId: ""
     },
     {
@@ -94,7 +94,7 @@ window.SITE_CONFIG = {
         en: "French Song Series · Voice & Piano"
       },
       year: "2021",
-      posterImage: "assets/images/bio-retrato-pb.jpg",
+      posterImage: "assets/images/palco-ufrj-maestro.jpg",
       youtubeId: ""
     },
     {
@@ -110,7 +110,7 @@ window.SITE_CONFIG = {
         en: "French Song Series · Voice & Piano"
       },
       year: "2021",
-      posterImage: "assets/images/editorial-maos-pb.jpg",
+      posterImage: "assets/images/retrato-pb-noite.jpg",
       youtubeId: ""
     }
   ],
@@ -178,17 +178,22 @@ window.SITE_CONFIG = {
       credit: "Acervo Oficial"
     },
     {
-      file: "assets/images/bio-rafael-monteiro.jpg",
-      label: { pt: "Retrato Clássico — Vestido Plissado", en: "Classic Portrait — Pleated Dress" },
-      credit: "Foto: Rafael Monteiro"
-    },
-    {
-      file: "assets/images/bio-retrato-pb.jpg",
-      label: { pt: "Retrato P&B — Perfil de Estúdio", en: "B&W Portrait — Studio Headshot" },
+      file: "assets/images/editorial-maos-pb.jpg",
+      label: { pt: "Retrato P&B — Mãos e Olhar", en: "B&W Portrait — Hands & Gaze" },
       credit: "Acervo Oficial"
     },
     {
-      file: "assets/images/palco-ufrj.jpg",
+      file: "assets/images/editorial-vestido-cinza.jpg",
+      label: { pt: "Retrato Editorial — Vestido Cinza ao Anoitecer", en: "Editorial Portrait — Silver-Grey Gown at Twilight" },
+      credit: "Acervo Oficial"
+    },
+    {
+      file: "assets/images/palco-cenerentola-holofote.jpg",
+      label: { pt: "Palco Operístico — Cena em Holofote", en: "Opera Stage — Spotlight Scene" },
+      credit: "Acervo Oficial"
+    },
+    {
+      file: "assets/images/palco-ufrj-orquestra.jpg",
       label: { pt: "Palco Sinfônico — Rapsódia para Contralto (UFRJ)", en: "Symphonic Stage — Alto Rhapsody (UFRJ)" },
       credit: "Foto: Vitor Jorge"
     }

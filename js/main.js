@@ -47,8 +47,11 @@
     // Accessible image alt & aria-label updates
     $("#hero-photo").alt = dict.hero.photoAlt;
     $("#bio-photo").alt = dict.bio.photoAlt;
-    $("#stage-interlude-photo").alt = dict.media.interludeAlt;
     $("#contact-photo").alt = dict.contact.photoAlt;
+
+    $("#main-nav").setAttribute("aria-label", dict.nav.mainNavLabel);
+    $("#mobile-nav").setAttribute("aria-label", dict.nav.mobileNavLabel);
+    $("#repertoire-tabs").setAttribute("aria-label", dict.nav.repertoireTabsLabel);
 
     const drawerOpen = !$("#mobile-drawer").hidden;
     $("#menu-toggle").setAttribute("aria-label", drawerOpen ? dict.nav.menuClose : dict.nav.menuOpen);
@@ -77,6 +80,73 @@
     $("#drawer-instagram").textContent = cfg.instagramHandle;
     $("#drawer-instagram").href = cfg.instagram;
     $("#contact-location").textContent = cfg.location[state.lang];
+  }
+
+  function renderHighlights() {
+    const blocks = window.I18N_DATA[state.lang].highlights || [];
+    $("#highlights-root").innerHTML = blocks
+      .map((block) => {
+        const themeClass = block.theme === "light" ? "theme-light" : "theme-dark";
+        if (block.pattern === "A") {
+          const posClass = block.captionPosition === "top-left" ? " caption-top-left" : "";
+          const imgStyle = block.objectPosition
+            ? ` style="object-position: ${escapeHtml(block.objectPosition)};"`
+            : "";
+          return `
+            <section class="highlight-cinematic ${themeClass}${posClass}" id="destaque-${escapeHtml(block.id)}">
+              <div class="cinematic-media">
+                <img src="${escapeHtml(block.image)}" alt="${escapeHtml(block.alt)}" loading="lazy" decoding="async"${imgStyle} />
+                <div class="cinematic-scrim" aria-hidden="true"></div>
+              </div>
+              <div class="container cinematic-caption-wrap">
+                <div class="cinematic-caption">
+                  <p class="highlight-phrase">${escapeHtml(block.phrase)}</p>
+                  <span class="highlight-signature">${escapeHtml(block.signature)}</span>
+                </div>
+              </div>
+            </section>`;
+        }
+
+        const alignClass = block.align === "photo-right" ? "is-reversed" : "";
+        return `
+          <section class="highlight-editorial ${themeClass} ${alignClass}" id="destaque-${escapeHtml(block.id)}">
+            <div class="container highlight-grid">
+              <div class="highlight-photo">
+                <img src="${escapeHtml(block.image)}" alt="${escapeHtml(block.alt)}" loading="lazy" decoding="async" />
+              </div>
+              <div class="highlight-copy">
+                <span class="hairline-accent" aria-hidden="true"></span>
+                <p class="highlight-phrase">${escapeHtml(block.phrase)}</p>
+                <span class="highlight-signature">${escapeHtml(block.signature)}</span>
+              </div>
+            </div>
+          </section>`;
+      })
+      .join("");
+  }
+
+  function renderRecognition() {
+    const rec = window.I18N_DATA[state.lang].recognition;
+    $("#recognition-root").innerHTML = `
+      <span class="section-index" id="recognition-label">${escapeHtml(rec.sectionLabel)}</span>
+      <blockquote class="recognition-quote">
+        <p>${escapeHtml(rec.quote)}</p>
+        <footer>
+          <cite>${escapeHtml(rec.quoteSource)}</cite>
+          <span class="recognition-context">(${escapeHtml(rec.quoteContext)})</span>
+        </footer>
+      </blockquote>
+      <div class="recognition-facts">
+        ${rec.facts
+          .map(
+            (fact) => `
+          <div class="recognition-fact">
+            <strong class="fact-title">${escapeHtml(fact.title)}</strong>
+            <span class="fact-detail">${escapeHtml(fact.detail)}</span>
+          </div>`
+          )
+          .join("")}
+      </div>`;
   }
 
   function renderBio() {
@@ -179,15 +249,18 @@
         <div class="showcase-copy">
           <h3 class="subsection-title subsection-title-light">${escapeHtml(gallery.gallerySubheading)}</h3>
           <p class="showcase-title">${escapeHtml(featured.title)}</p>
-          <button type="button" class="btn btn-dark-outline" data-lightbox-target="gallery">${escapeHtml(featured.zoomHint)}</button>
+          <div class="showcase-actions">
+            <button type="button" class="btn btn-dark-outline" data-lightbox-target="gallery">${escapeHtml(featured.zoomHint)}</button>
+            <button type="button" class="btn btn-crimson" id="gallery-presskit-btn">${escapeHtml(gallery.pressKitBtn)}</button>
+          </div>
         </div>
-        <button type="button" class="showcase-photo-btn" data-lightbox-target="gallery" aria-label="${escapeHtml(featured.zoomHint)}">
+        <button type="button" class="showcase-photo-btn" data-lightbox-target="gallery" aria-label="${escapeHtml(featured.title)} — ${escapeHtml(featured.zoomHint)}">
           <img src="${escapeHtml(featured.src)}" alt="${escapeHtml(featured.alt)}" loading="lazy" decoding="async" />
         </button>
       </div>`;
 
     $("#press-featured").innerHTML = `
-      <button type="button" class="press-cover-btn" data-lightbox-target="press" aria-label="${escapeHtml(pressPhoto.zoomHint)}">
+      <button type="button" class="press-cover-btn" data-lightbox-target="press" aria-label="${escapeHtml(pressPhoto.title)} — ${escapeHtml(pressPhoto.zoomHint)}">
         <div class="press-cover-frame">
           <img src="${escapeHtml(pressPhoto.src)}" alt="${escapeHtml(pressPhoto.alt)}" loading="lazy" decoding="async" />
         </div>
@@ -223,6 +296,8 @@
 
   function renderAll() {
     applyStaticTranslations();
+    renderHighlights();
+    renderRecognition();
     renderBio();
     renderSeasons();
     renderRepertoire();
@@ -265,6 +340,12 @@
     $("#media-modal").hidden = false;
     document.body.style.overflow = "hidden";
     $("#media-modal-close").focus();
+  }
+
+  function openPressKit() {
+    $("#presskit-modal").hidden = false;
+    document.body.style.overflow = "hidden";
+    $("#presskit-close").focus();
   }
 
   function closeAllModals() {
@@ -326,6 +407,11 @@
       const lightboxBtn = e.target.closest("[data-lightbox-target]");
       if (lightboxBtn) {
         openLightbox(lightboxBtn.getAttribute("data-lightbox-target"));
+        return;
+      }
+
+      if (e.target.closest("#open-presskit-btn, #contact-presskit-btn, #gallery-presskit-btn")) {
+        openPressKit();
       }
     });
 
@@ -344,14 +430,6 @@
         navigator.clipboard.writeText(email).then(() => showToast(msg));
       }
     });
-
-    const openPressKit = () => {
-      $("#presskit-modal").hidden = false;
-      document.body.style.overflow = "hidden";
-      $("#presskit-close").focus();
-    };
-    $("#open-presskit-btn").addEventListener("click", openPressKit);
-    $("#contact-presskit-btn").addEventListener("click", openPressKit);
 
     $("#lightbox-close").addEventListener("click", closeAllModals);
     $("#media-modal-close").addEventListener("click", closeAllModals);

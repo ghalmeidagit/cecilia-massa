@@ -5,7 +5,7 @@ window.I18N_DATA = {
   pt: {
     meta: {
       title: "Cecília Massa — Mezzo-Soprano | Ópera, Concerto & Música de Câmara",
-      description: "Portfólio oficial da mezzo-soprano brasileira Cecília Massa. Ópera, repertório sinfônico e sacro, música de câmara e contato para contratações."
+      description: "Portfólio oficial da mezzo-soprano brasileira Cecília Massa. Ópera, concerto sinfônico e música de câmara — entre o barroco, o bel canto e o repertório contemporâneo."
     },
     nav: {
       bio: "Biografia",
@@ -14,6 +14,9 @@ window.I18N_DATA = {
       media: "Mídia",
       gallery: "Galeria",
       contact: "Contato",
+      mainNavLabel: "Navegação principal",
+      mobileNavLabel: "Menu mobile",
+      repertoireTabsLabel: "Categorias de repertório",
       menuOpen: "Abrir menu",
       menuClose: "Fechar menu",
       closeModal: "Fechar",
@@ -23,12 +26,77 @@ window.I18N_DATA = {
       eyebrow: "MEZZO-SOPRANO",
       firstName: "Cecília",
       lastName: "Massa",
-      subtitle: "Ópera · Concerto Sinfônico · Música de Câmara",
+      subtitle: "Ópera, concerto sinfônico e música de câmara — entre o barroco, o bel canto e o repertório contemporâneo.",
       ctaContact: "Contato",
       photoAlt: "Cecília Massa — Mezzo-Soprano, retrato editorial de perfil"
     },
+    highlights: [
+      {
+        id: "career-arc",
+        pattern: "B",
+        theme: "light",
+        align: "photo-left",
+        image: "assets/images/editorial-vestido-cinza.jpg",
+        alt: "Cecília Massa em vestido cinza de tule sob o céu azul ao anoitecer",
+        phrase: "Do Magnificat de Bach à ópera brasileira contemporânea.",
+        signature: "THEATRO MUNICIPAL DE SÃO PAULO"
+      },
+      {
+        id: "operatic-stage",
+        pattern: "A",
+        theme: "dark",
+        align: "full-bleed",
+        captionPosition: "top-left",
+        objectPosition: "center 72%",
+        image: "assets/images/palco-cenerentola-holofote.jpg",
+        alt: "Cecília Massa no palco em cena de ópera sob foco de luz, cercada por cortinas carmim",
+        phrase: "Entre Rossini, Cilea, Massenet e Richard Strauss.",
+        signature: "THEATRO SÃO PEDRO · THEATRO MUNICIPAL DE SÃO PAULO"
+      },
+      {
+        id: "brazilian-opera",
+        pattern: "B",
+        theme: "light",
+        align: "photo-right",
+        image: "assets/images/editorial-maos-pb.jpg",
+        alt: "Retrato em preto e branco de Cecília Massa com as mãos emoldurando o rosto",
+        phrase: "Do resgate histórico do século XIX à criação contemporânea.",
+        signature: "A NOITE DE SÃO JOÃO · O AFIADOR DE FACAS"
+      },
+      {
+        id: "symphonic-repertoire",
+        pattern: "A",
+        theme: "dark",
+        align: "full-bleed",
+        objectPosition: "center 44%",
+        image: "assets/images/palco-ufrj-orquestra.jpg",
+        alt: "Cecília Massa como solista diante da Orquestra Sinfônica da UFRJ e do Coral Brasil Ensemble",
+        phrase: "Bach e Brahms: a voz no repertório sinfônico.",
+        signature: "ORQUESTRA SINFÔNICA DA UFRJ · ORQUESTRA SINFÔNICA MUNICIPAL"
+      }
+    ],
+    recognition: {
+      sectionLabel: "Reconhecimento & Crítica",
+      quote: "Destacada entre os excelentes intérpretes de A Noite de São João, a mezzo-soprano Cecília Massa recebeu menção elogiosa na crítica de Jorge Coli.",
+      quoteSource: "Jorge Coli · Revista CONCERTO",
+      quoteContext: "sobre A Noite de São João",
+      facts: [
+        {
+          title: "L’Opera International Magazine",
+          detail: "Destaque de capa (Il Noce di Benevento)"
+        },
+        {
+          title: "Prêmio APCA & Prêmio CONCERTO",
+          detail: "Elenco de Dom Quixote · Theatro São Pedro"
+        },
+        {
+          title: "Bachkantaten-Akademie · Alemanha",
+          detail: "Concertos dedicados a J. S. Bach"
+        }
+      ]
+    },
     bio: {
-      sectionLabel: "01 — Biografia",
+      sectionLabel: "01 — Trajetória",
       marginLabel: "TRAJETÓRIA ARTÍSTICA",
       heading: "Voz, cena e precisão estilística.",
       photoCaption: "Cecília Massa",
@@ -99,17 +167,6 @@ window.I18N_DATA = {
         }
       ]
     },
-    /* Histórico com datas preservado internamente para referência futura:
-       - 28 NOV 2026: Cantos Ancestrais (OSUSP, Centro Cultural Camargo Guarnieri)
-       - SET 2026: Cinderela Itinerante (Theatro São Pedro — Monte Mor, Sorocaba, Taubaté)
-       - OUT 2026: Orfeu no Inferno (Theatro São Pedro)
-       - MAR 2019: O Sagrado e o Profano — Magnificat (Theatro Municipal de SP)
-       - NOV 2019: Requiem de Mozart (Auditório Ibirapuera)
-       - JUN 2019: Missa em Dó Maior de Beethoven (Catedral da Sé & CCSP)
-       - OUT 2019: Toriba Musical (Hotel Toriba, Campos do Jordão)
-       - JUL 2018: Confissões (Sesc Santana)
-       - 2016–2017: Elenco Estável Theatro São Pedro
-    */
     repertoire: {
       sectionLabel: "03 — Repertório",
       marginLabel: "CATÁLOGO DE OBRAS",
@@ -165,8 +222,6 @@ window.I18N_DATA = {
     media: {
       sectionLabel: "04 — Mídia",
       heading: "Escuta e presença em cena.",
-      interludeCaption: "Rapsódia para Contralto, Op. 53 (J. Brahms) · Orquestra Sinfônica da UFRJ e Coral Brasil Ensemble · Regência: Fernando Malheiro",
-      interludeAlt: "Cecília Massa cantando como solista diante da Orquestra Sinfônica da UFRJ e do Coral Brasil Ensemble",
       videosHeading: "Vídeos",
       videoBadgeReady: "Assistir",
       videoBadgePending: "Em breve",
@@ -179,6 +234,7 @@ window.I18N_DATA = {
       sectionLabel: "05 — Galeria & Imprensa",
       heading: "Retrato editorial & reconhecimento.",
       gallerySubheading: "Galeria",
+      pressKitBtn: "Press Kit & Fotos em Alta",
       featuredPhoto: {
         src: "assets/images/hero-coruja-pb.jpg",
         title: "Cecília Massa — Retrato Editorial",
@@ -244,7 +300,7 @@ window.I18N_DATA = {
   en: {
     meta: {
       title: "Cecília Massa — Mezzo-Soprano | Opera, Symphonic & Chamber Music",
-      description: "Official portfolio of Brazilian mezzo-soprano Cecília Massa. Opera, sacred & symphonic repertoire, chamber music, and booking inquiries."
+      description: "Official portfolio of Brazilian mezzo-soprano Cecília Massa. Opera, symphonic concert, and chamber music — spanning Baroque, bel canto, and contemporary repertoire."
     },
     nav: {
       bio: "Biography",
@@ -253,6 +309,9 @@ window.I18N_DATA = {
       media: "Media",
       gallery: "Gallery",
       contact: "Contact",
+      mainNavLabel: "Main navigation",
+      mobileNavLabel: "Mobile menu",
+      repertoireTabsLabel: "Repertoire categories",
       menuOpen: "Open menu",
       menuClose: "Close menu",
       closeModal: "Close",
@@ -262,9 +321,74 @@ window.I18N_DATA = {
       eyebrow: "MEZZO-SOPRANO",
       firstName: "Cecília",
       lastName: "Massa",
-      subtitle: "Opera · Symphonic Concert · Chamber Music",
+      subtitle: "Opera, symphonic concert, and chamber music — spanning Baroque, bel canto, and contemporary repertoire.",
       ctaContact: "Contact",
       photoAlt: "Cecília Massa — Mezzo-Soprano, editorial profile portrait"
+    },
+    highlights: [
+      {
+        id: "career-arc",
+        pattern: "B",
+        theme: "light",
+        align: "photo-left",
+        image: "assets/images/editorial-vestido-cinza.jpg",
+        alt: "Cecília Massa in a silver-grey tulle evening gown against a twilight blue sky",
+        phrase: "From Bach’s Magnificat to contemporary Brazilian opera.",
+        signature: "THEATRO MUNICIPAL DE SÃO PAULO"
+      },
+      {
+        id: "operatic-stage",
+        pattern: "A",
+        theme: "dark",
+        align: "full-bleed",
+        captionPosition: "top-left",
+        objectPosition: "center 72%",
+        image: "assets/images/palco-cenerentola-holofote.jpg",
+        alt: "Cecília Massa on stage in an opera performance under a dramatic spotlight framed by crimson curtains",
+        phrase: "Spanning Rossini, Cilea, Massenet, and Richard Strauss.",
+        signature: "THEATRO SÃO PEDRO · THEATRO MUNICIPAL DE SÃO PAULO"
+      },
+      {
+        id: "brazilian-opera",
+        pattern: "B",
+        theme: "light",
+        align: "photo-right",
+        image: "assets/images/editorial-maos-pb.jpg",
+        alt: "Black-and-white portrait of Cecília Massa with both hands framing her face",
+        phrase: "From 19th-century historical revival to contemporary creation.",
+        signature: "A NOITE DE SÃO JOÃO · O AFIADOR DE FACAS"
+      },
+      {
+        id: "symphonic-repertoire",
+        pattern: "A",
+        theme: "dark",
+        align: "full-bleed",
+        objectPosition: "center 44%",
+        image: "assets/images/palco-ufrj-orquestra.jpg",
+        alt: "Cecília Massa performing as soloist with the UFRJ Symphony Orchestra and Coral Brasil Ensemble",
+        phrase: "Bach and Brahms: the voice in the symphonic repertoire.",
+        signature: "ORQUESTRA SINFÔNICA DA UFRJ · ORQUESTRA SINFÔNICA MUNICIPAL"
+      }
+    ],
+    recognition: {
+      sectionLabel: "Recognition & Press",
+      quote: "Praised among the standout performers of A Noite de São João, mezzo-soprano Cecília Massa earned critical acclaim from Jorge Coli.",
+      quoteSource: "Jorge Coli · Revista CONCERTO",
+      quoteContext: "on A Noite de São João",
+      facts: [
+        {
+          title: "L’Opera International Magazine",
+          detail: "Cover feature (Il Noce di Benevento)"
+        },
+        {
+          title: "APCA Award & CONCERTO Award",
+          detail: "Cast of Don Quichotte · Theatro São Pedro"
+        },
+        {
+          title: "Bachkantaten-Akademie · Germany",
+          detail: "Concerts dedicated to J. S. Bach"
+        }
+      ]
     },
     bio: {
       sectionLabel: "01 — Biography",
@@ -393,8 +517,6 @@ window.I18N_DATA = {
     media: {
       sectionLabel: "04 — Media",
       heading: "Listening and stage presence.",
-      interludeCaption: "Alto Rhapsody, Op. 53 (J. Brahms) · UFRJ Symphony Orchestra & Coral Brasil Ensemble · Conductor: Fernando Malheiro",
-      interludeAlt: "Cecília Massa performing as soloist with the UFRJ Symphony Orchestra and Coral Brasil Ensemble",
       videosHeading: "Videos",
       videoBadgeReady: "Watch",
       videoBadgePending: "Coming soon",
@@ -407,6 +529,7 @@ window.I18N_DATA = {
       sectionLabel: "05 — Gallery & Press",
       heading: "Editorial portrait & acclaim.",
       gallerySubheading: "Gallery",
+      pressKitBtn: "Press Kit & Hi-Res Photos",
       featuredPhoto: {
         src: "assets/images/hero-coruja-pb.jpg",
         title: "Cecília Massa — Editorial Portrait",
