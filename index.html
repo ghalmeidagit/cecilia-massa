@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cecília Massa — Mezzo-Soprano | Ópera, Concerto &amp; Música de Câmara</title>
-  <meta name="description" content="Portfólio oficial da mezzo-soprano brasileira Cecília Massa. Ópera, repertório sinfônico e sacro, música de câmara e contato para contratações." />
+  <meta name="description" content="Portfólio oficial da mezzo-soprano brasileira Cecília Massa. Ópera, concerto sinfônico e música de câmara — entre o barroco, o bel canto e o repertório contemporâneo." />
 
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Cecília Massa — Mezzo-Soprano" />
-  <meta property="og:description" content="Ópera · Concerto Sinfônico · Música de Câmara" />
+  <meta property="og:description" content="Ópera, concerto sinfônico e música de câmara — entre o barroco, o bel canto e o repertório contemporâneo." />
   <meta property="og:image" content="assets/images/hero-perfil.jpg" />
 
   <!-- Editorial Typography: Playfair Display, Cormorant Garamond, Montserrat, Inter -->
@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css?v=20261218c" />
 </head>
 <body>
   <!-- Fixed Architectural Header -->
@@ -28,7 +28,7 @@
         <span class="wordmark-voice">MEZZO-SOPRANO</span>
       </a>
 
-      <nav class="main-nav" aria-label="Navegação principal">
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
         <a href="#biografia" data-i18n="nav.bio">Biografia</a>
         <a href="#temporadas" data-i18n="nav.seasons">Temporadas</a>
         <a href="#repertorio" data-i18n="nav.repertoire">Repertório</a>
@@ -55,7 +55,7 @@
   <!-- Mobile Full-Screen Editorial Drawer -->
   <div class="mobile-drawer" id="mobile-drawer" hidden>
     <div class="mobile-drawer-inner">
-      <nav class="mobile-nav" aria-label="Menu mobile">
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Menu mobile">
         <a href="#biografia" data-i18n="nav.bio">Biografia</a>
         <a href="#temporadas" data-i18n="nav.seasons">Temporadas</a>
         <a href="#repertorio" data-i18n="nav.repertoire">Repertório</a>
@@ -87,7 +87,7 @@
             <span class="hero-title-line hero-title-italic" data-i18n="hero.lastName">Massa</span>
           </h1>
 
-          <p class="hero-subtitle" data-i18n="hero.subtitle">Ópera · Concerto Sinfônico · Música de Câmara</p>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">Ópera, concerto sinfônico e música de câmara — entre o barroco, o bel canto e o repertório contemporâneo.</p>
 
           <div class="hero-actions">
             <a href="#contato" class="btn btn-outline" data-i18n="hero.ctaContact">Contato</a>
@@ -102,7 +102,15 @@
       </div>
     </section>
 
-    <!-- 01 · BIOGRAFIA & PRESS KIT (LIGHT GALLERY) -->
+    <!-- DESTAQUES VISUAIS (4 BLOCOS ALTERNANDO PADRÃO B E PADRÃO A) -->
+    <div id="highlights-root" aria-label="Destaques visuais"></div>
+
+    <!-- RECONHECIMENTO & CRÍTICA (BLOCO TIPOGRÁFICO SILENCIOSO) -->
+    <section class="section-recognition theme-dark" id="reconhecimento" aria-labelledby="recognition-label">
+      <div class="container recognition-inner" id="recognition-root"></div>
+    </section>
+
+    <!-- 01 · TRAJETÓRIA / BIOGRAFIA & PRESS KIT (LIGHT GALLERY) -->
     <section class="section-bio theme-light" id="biografia">
       <div class="container editorial-layout">
         <aside class="editorial-margin" aria-hidden="true">
@@ -122,7 +130,7 @@
           </div>
 
           <div class="bio-content">
-            <span class="section-index" data-i18n="bio.sectionLabel">01 — Biografia</span>
+            <span class="section-index" data-i18n="bio.sectionLabel">01 — Trajetória</span>
             <h2 class="section-heading" data-i18n="bio.heading">Voz, cena e precisão estilística.</h2>
 
             <div class="bio-panel" id="bio-panel"></div>
@@ -166,7 +174,7 @@
             </div>
           </div>
 
-          <div class="tabs-bar" role="tablist" aria-label="Categorias de repertório">
+          <div class="tabs-bar" id="repertoire-tabs" role="tablist" aria-label="Categorias de repertório">
             <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-rep-tab="opera" data-i18n="repertoire.tabs.opera">Ópera</button>
             <button type="button" class="tab-btn" role="tab" aria-selected="false" data-rep-tab="symphonic" data-i18n="repertoire.tabs.symphonic">Sinfônico &amp; Sacro</button>
             <button type="button" class="tab-btn" role="tab" aria-selected="false" data-rep-tab="chamber" data-i18n="repertoire.tabs.chamber">Câmara &amp; Barroco</button>
@@ -183,17 +191,8 @@
       </div>
     </section>
 
-    <!-- 04 · PALCO & MÍDIA (DARK CHIAROSCURO) -->
+    <!-- 04 · MÍDIA (DARK CHIAROSCURO — VÍDEOS EM DESTAQUE + ÁUDIO) -->
     <section class="section-media theme-dark" id="midia">
-      <div class="stage-interlude">
-        <img src="assets/images/palco-ufrj.jpg" id="stage-interlude-photo" alt="Cecília Massa cantando como solista diante da Orquestra Sinfônica da UFRJ e do Coral Brasil Ensemble" loading="lazy" decoding="async" />
-        <div class="stage-interlude-overlay"></div>
-        <div class="container stage-interlude-caption">
-          <span class="hairline-accent" aria-hidden="true"></span>
-          <p data-i18n="media.interludeCaption">Rapsódia para Contralto, Op. 53 (J. Brahms) · Orquestra Sinfônica da UFRJ e Coral Brasil Ensemble · Regência: Fernando Malheiro</p>
-        </div>
-      </div>
-
       <div class="container media-content">
         <div class="section-header-split">
           <div>
@@ -330,8 +329,8 @@
   <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="js/media-config.js"></script>
-  <script src="js/i18n.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/media-config.js?v=20261218c"></script>
+  <script src="js/i18n.js?v=20261218c"></script>
+  <script src="js/main.js?v=20261218c"></script>
 </body>
 </html>
